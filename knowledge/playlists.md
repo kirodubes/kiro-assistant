@@ -24,8 +24,8 @@ Browse-the-whole-series links for Kiro itself. Prefer the individual
 videos in [videos.md](./videos.md) first; these are for when the user
 wants everything in one place.
 
-- [KIRO series](https://www.youtube.com/playlist?list=PLlloYVGq5pS5ZnnlRkIMgNo1zSoL8wT3G) — 214 videos — The current numbered KIRO tutorial series — the up-to-date Kiro videos.
-- [KIRO AI](https://www.youtube.com/playlist?list=PLlloYVGq5pS4YHErtuybVdRJttrjRwceS) — 36 videos — Using AI tooling on Kiro.
+- [KIRO series](https://www.youtube.com/playlist?list=PLlloYVGq5pS5ZnnlRkIMgNo1zSoL8wT3G) — 220 videos — The current numbered KIRO tutorial series — the up-to-date Kiro videos.
+- [KIRO AI](https://www.youtube.com/playlist?list=PLlloYVGq5pS4YHErtuybVdRJttrjRwceS) — 37 videos — Using AI tooling on Kiro.
 - [KIRO overview](https://www.youtube.com/playlist?list=PLlloYVGq5pS7-3Q58qnFA-O_JBg0PmK2M) — 19 videos — High-level overviews of what Kiro is and ships.
 - [KIRO ATT](https://www.youtube.com/playlist?list=PLlloYVGq5pS4dmCbN1iyZAULI3-9uUGiV) — 13 videos — ATT (ArchLinux Tweak Tool) demonstrated on Kiro.
 - [Kiro](https://www.youtube.com/playlist?list=PLlloYVGq5pS71UubmlKjjw131PjixMIjW) — 51 videos — Kiro videos.
@@ -135,7 +135,7 @@ wants everything in one place.
 
 ### Workflow / philosophy
 
-- [It is all Arch Linux](https://www.youtube.com/playlist?list=PLlloYVGq5pS5nn1_3ws7iIo_Nys9PTcH2) — 86 videos — Why Arch-based distros share the same foundations.
+- [It is all Arch Linux](https://www.youtube.com/playlist?list=PLlloYVGq5pS5nn1_3ws7iIo_Nys9PTcH2) — 87 videos — Why Arch-based distros share the same foundations.
 - [Workflow](https://www.youtube.com/playlist?list=PLlloYVGq5pS6pA63D4qfi224OvVkpIKQR) — 71 videos — General Linux workflow and productivity habits — stays relevant for years.
 
 ## When nothing here fits

@@ -1,5 +1,5 @@
 {
-  "last_published": "2026-11-29T09:00:12Z",
+  "last_published": "2026-12-03T17:49:56Z",
   "videos": {
     "--PJ5MxTTE8": {
       "cls": "caps",
@@ -362,6 +362,13 @@
       "summary": "Only for early adopters - starting with the ISO v26.06.14 - that is the default This one is mainly for everyone who already adopted Kiro and has been rolling for a few weeks \u2014 but if you are brand new, you get a full tour too. I install Kiro fresh in VirtualBox from an earlier\u2026",
       "title": "KIRO 106 : Kiro now signs its packages \u2014 enabling verification - only for early adopters"
     },
+    "7SmwRdQqht8": {
+      "cls": "caps",
+      "id": "7SmwRdQqht8",
+      "published": "2026-11-30T12:08:24Z",
+      "summary": "Build your own Linux ISO, your way. In this video we use the Kiro ISO Builder (KIB) to make a MATE-only Kiro ISO from scratch: pick the graphics driver, choose a kernel, strip out the apps you never use, and see how big the ISO will be before you build it. First, a look at\u2026",
+      "title": "KIRO 231 : Kiro ISO Builder: build your own MATE ISO, pick your kernel, see the ISO size first"
+    },
     "7t4Mqb3NLEs": {
       "cls": "caps",
       "id": "7t4Mqb3NLEs",
@@ -488,6 +495,13 @@
       "summary": "A whatif - can we automatically rebuild Calamares when it crashes You will need internet to do so If you want to build it manually you need to copy/paste the pkgbuild folder from Calamares to your own home directory of the liveuser to have write permissions Forgot to tell that\u2026",
       "title": "Kiro 019 : Calamares will be built automatically when it crashes",
       "website": false
+    },
+    "AnWbkuHG1R0": {
+      "cls": "low",
+      "id": "AnWbkuHG1R0",
+      "published": "2026-12-03T09:00:11Z",
+      "summary": "Every look of KiroTux Niri Noctalia in a few seconds. Arch-based ISO + premium settings app, by donation: ko-fi.com/erikdubois/shop",
+      "title": "KiroTux Niri Noctalia v26.11.28 in seconds"
     },
     "AvfbE1Ga5J8": {
       "cls": "caps",
@@ -633,6 +647,13 @@
       "summary": "River is one of the Wayland tiling window managers worth knowing about, and in this video we sit down and actually try to get it running. First we lay out the field, the tiling compositors people keep asking about, Sway, Hyprland, Niri, Wayfire, MangoWC, dwl and Qtile on its\u2026",
       "title": "KIRO 091 : Install Riverwm on Kiro - find code online for a nice recent config to try out",
       "website": false
+    },
+    "Ep9tEAEJWL0": {
+      "cls": "caps",
+      "id": "Ep9tEAEJWL0",
+      "published": "2026-11-29T15:00:29Z",
+      "summary": "The new KiroTux ISOs are out on kiroproject.be, and the boot-up got better. In this quick video I boot the Hyprland, Niri and Wayfire editions in a QEMU virtual machine and show you the new welcome screen that greets you on the live ISO. Why a welcome screen on the live ISO In a\u2026",
+      "title": "KIROTUX 026 : New KiroTux ISOs: welcome screen fixes your virtual machine resolution in one click"
     },
     "EtejCGgzzbY": {
       "cls": "caps",
@@ -866,6 +887,13 @@
       "title": "KIRO 024 : Automatic Driver Detection on Kiro with CHWD",
       "website": true
     },
+    "KpkH7pBbczE": {
+      "cls": "low",
+      "id": "KpkH7pBbczE",
+      "published": "2026-12-03T09:00:08Z",
+      "summary": "New in KiroTux Niri Noctalia v26.11.28: 13 built-in themes, a Welcome tour and more in the KiroTux premium settings app. Available by donation: ko-fi.com/erikdubois/shop",
+      "title": "KiroTux Niri Noctalia v26.11.28 - new themes and premium app"
+    },
     "KqGPXcpxK5Q": {
       "cls": "caps",
       "id": "KqGPXcpxK5Q",
@@ -881,6 +909,13 @@
       "summary": "",
       "title": "KIRO 000: Help fund Kiro \u2014 channel memberships are open",
       "website": false
+    },
+    "KwsXJdCeKiM": {
+      "cls": "caps",
+      "id": "KwsXJdCeKiM",
+      "published": "2026-11-29T12:34:36Z",
+      "summary": "The December 2026 Kiro ISO is out, with XFCE and Ohmychadwm on one ISO. The seven KiroTux editions (four Hyprland, two Niri and Wayfire) were released at the same time. In this video I install it from scratch in a VM and go through every change in the release notes. Kiro speaks\u2026",
+      "title": "KIRO 230 : Kiro ISO v26.12.01 : 14 languages, AUR safety check, own NVIDIA picker and new icons"
     },
     "L2VbVuRZdM4": {
       "cls": "low",
@@ -1690,6 +1725,13 @@
       "title": "Kiro 034 : Build Kiro ISO with Nvidia drivers: open, 580xx or 390xx",
       "website": false
     },
+    "aKbGtbdHFhE": {
+      "cls": "caps",
+      "id": "aKbGtbdHFhE",
+      "published": "2026-12-03T17:49:56Z",
+      "summary": "Linux gaming on Kiro: should we build a dedicated Kiro gaming app? Someone in the community asked whether ArchLinux Tweak Tool (ATT) could get a gaming section. ATT is already big, so a separate app may be the better idea, the same way ATT already links out to the Fish Tweak\u2026",
+      "title": "KIRO 235 : Linux Gaming on Kiro: Should We Build a Kiro Gaming App? Tell Me What Gamers Need"
+    },
     "aZHtcV3rkB4": {
       "cls": "caps",
       "id": "aZHtcV3rkB4",
@@ -1992,6 +2034,13 @@
       "summary": "Every look of KiroTux Niri Noctalia in a few seconds. Arch-based ISO + premium settings app, by donation: ko-fi.com/erikdubois/shop",
       "title": "KiroTux Niri Noctalia in seconds"
     },
+    "ivh9B85zfsA": {
+      "cls": "caps",
+      "id": "ivh9B85zfsA",
+      "published": "2026-12-03T10:34:10Z",
+      "summary": "Ohmychadwm now installs cleanly on pure Arch Linux. A few months ago someone on YouTube told me they had done a fresh Arch install, added Ohmychadwm and ran into problems. That went on my to-do list, and today it is fixed. Claude Code did most of the testing for me. On the Kiro\u2026",
+      "title": "KIRO 234 : Ohmychadwm on a fresh Archinstall: Claude Code built the VM, one button adds the rest"
+    },
     "j8cIYWBedFE": {
       "cls": "low",
       "id": "j8cIYWBedFE",
@@ -2102,6 +2151,13 @@
       "published": "2026-06-21T07:29:58Z",
       "summary": "The best way to test a system is to actually work on it. So that is exactly what I am doing here: running a fresh Kiro ISO on real hardware, downloaded only an hour before recording, and using it the way any other user would. Instead of reaching for my usual scripts, I went the\u2026",
       "title": "KIRO 120 : KDE Plasma audio visualizer widget with Cava \u2014 a relaxing music desktop on Kiro"
+    },
+    "lBYuQ_DimfU": {
+      "cls": "caps",
+      "id": "lBYuQ_DimfU",
+      "published": "2026-12-01T15:17:43Z",
+      "summary": "Setting up three monitors on Hyprland, Niri or Wayfire no longer means editing config files. The latest KiroTux ISOs and the newest premium apps have a drag-and-drop Displays page: put your screens in the right order with your mouse, press Apply, done. In this video I show it on\u2026",
+      "title": "KIRO 233 : Multi screens on any KiroTux Hyprland/Niro/Wayfire: drag and drop your monitors"
     },
     "lOXbZ_B2y6E": {
       "cls": "caps",
@@ -2246,6 +2302,13 @@
       "summary": "git clone https://github.com/kirodubes/iso ==========Sharing knowledge on Youtube/Github========== Kiro : https://sourceforge.net/projects/kiro/files/ Github : https://github.com/kirodubes Youtube : https://www.youtube.com/erikdubois Github : https://github.com/erikdubois\u2026",
       "title": "Kiro 002 : How to build the KIRO ISO",
       "website": false
+    },
+    "oXJv3XC7kYs": {
+      "cls": "low",
+      "id": "oXJv3XC7kYs",
+      "published": "2026-12-02T11:00:21Z",
+      "summary": "Every look of KiroTux Hyprland Noctalia in a few seconds. Arch-based ISO + premium settings app, by donation: ko-fi.com/erikdubois/shop",
+      "title": "KiroTux Hyprland Noctalia v26.11.28 in seconds"
     },
     "opP-lwoXQX4": {
       "cls": "low",
@@ -2618,6 +2681,13 @@
       "summary": "Kiro Atelier turns your photos and wallpapers into AI paintings, and in this video you see it at work from the first start to a finished wallpaper. The AI runs locally on your own NVIDIA graphics card: your pictures never go online. KA Check came up green in the previous video,\u2026",
       "title": "KIRO 210 : Kiro Atelier at work: paint your wallpapers with local AI, from setup to wallpaper"
     },
+    "z0uI5BlZL24": {
+      "cls": "caps",
+      "id": "z0uI5BlZL24",
+      "published": "2026-11-30T15:42:26Z",
+      "summary": "Setting up three monitors on Linux should not be a puzzle. The Displays page in the Ohmychadwm Tweak Tool now shows your screens as numbered boxes: drag each one to where it stands on your desk, press Apply, and you're done. It's free on Kiro, so open Alacritty with Ctrl+Alt+T,\u2026",
+      "title": "KIRO 232 : Three monitors made easy: drag and drop your screens in the Ohmychadwm Tweak Tool"
+    },
     "z5xIYny1pQY": {
       "cls": "caps",
       "id": "z5xIYny1pQY",
@@ -2640,6 +2710,13 @@
       "summary": "Take KIRO for a test run and see if you like it",
       "title": "Kiro news 02 : Kiro ISO - Installation and overview of the KIRO ISO",
       "website": false
+    },
+    "zjm1CjdV3B4": {
+      "cls": "low",
+      "id": "zjm1CjdV3B4",
+      "published": "2026-12-02T09:00:30Z",
+      "summary": "New in KiroTux Hyprland Noctalia v26.11.28: 13 built-in themes, a Welcome tour and more in the KiroTux premium settings app. Available by donation: ko-fi.com/erikdubois/shop",
+      "title": "KiroTux Hyprland Noctalia v26.11.28 - new themes and premium app"
     },
     "zswmInt0SSs": {
       "cls": "caps",
