@@ -81,7 +81,7 @@ Button labels in every ATT language (from ATT's own translations):
 
 ATT: **Desktop - Wayland** → tick one or more → **Install selected**. If the
 install button is grey, nemesis_repo was switched off: enable it (see below). Editions with
-different shells (DMS, Noctalia, Noctura) can't be installed together. Log out
+different shells (DMS, Noctalia) can't be installed together. Log out
 and pick the session at login. See [wayland.md](./wayland.md).
 
 Button labels in every ATT language (from ATT's own translations):

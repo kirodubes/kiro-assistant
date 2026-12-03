@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026.12.03
+
+### What Changed
+- The Wayland answers no longer offer Hyprland Noctura: kiro-hyprland-noctura is retired (never an official edition; packages and repos deleted). The edition count is now 13.
+
+### Technical Details
+- `knowledge/wayland.md` (count, edition list, shell-conflict line) and `knowledge/howto.md` (shell-conflict
+  line). `knowledge/videos.md` keeps the KIRO 154 video entry: it is a published video.
+
+### Files Modified
+- `knowledge/wayland.md`, `knowledge/howto.md`
+
 ## 2026.11.09
 
 ### Full knowledge review: the pack matches Kiro as it ships today

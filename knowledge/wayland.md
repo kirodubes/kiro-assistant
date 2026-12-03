@@ -10,10 +10,10 @@ Kiro boots an **X11** session by default (XFCE or ohmychadwm). Wayland is
 
 ## ATT → Desktop - Wayland
 
-14 Kiro Wayland configs, each a `kiro-*` package from nemesis_repo:
+13 Kiro Wayland configs, each a `kiro-*` package from nemesis_repo:
 
-- **Hyprland** — plain, and with the **Noctalia**, **Noctura** or
-  **Dank Material Shell** (DMS) shells
+- **Hyprland** — plain, and with the **Noctalia** or **Dank Material Shell**
+  (DMS) shells
 - **Niri** — **Ohmyniri**, **Niri Noctalia**, **Niri Dank Material Shell**
 - **Sway** (swayfx), **Wayfire**, **River**, **Labwc**, **Mango**, **Scroll**,
   **Dwl**
@@ -23,7 +23,7 @@ How it works:
 - Tick one or more → **Install selected**. The button stays grey until an
   extra repo (nemesis_repo, chaotic-aur or cachyos) is enabled on ATT's
   **Pacman** page — on Kiro nemesis_repo is already on.
-- Editions built on **different shells** (DMS, Noctalia, Noctura) can't be
+- Editions built on **different shells** (DMS, Noctalia) can't be
   installed together; ATT warns first.
 - **Remove selected** removes only the config package; the compositor and
   `~/.config` stay. ATT refuses to remove the session you are logged into.
