@@ -108,14 +108,14 @@ def summarize(description):
 
 
 def fetch_new(yt, since):
-    """Return (new_videos, newest_published). Stops at the first video that is
+    """Return (new_public_videos, cursor). Stops at the first video that is
     not newer than `since` (uploads come back newest-first)."""
     ch = yt.channels().list(part="contentDetails", mine=True).execute()
     uploads = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
     new, newest, token, stop = [], since, None, False
     while not stop:
         resp = yt.playlistItems().list(
-            part="snippet", playlistId=uploads, maxResults=50, pageToken=token
+            part="snippet,status", playlistId=uploads, maxResults=50, pageToken=token
         ).execute()
         for it in resp["items"]:
             sn = it["snippet"]
@@ -123,6 +123,11 @@ def fetch_new(yt, since):
             if since and pub <= since:
                 stop = True
                 break
+            # The owner also sees private uploads. Skip them, and keep the cursor
+            # below them so they are picked up once they go public.
+            if it["status"]["privacyStatus"] != "public":
+                newest = since
+                continue
             newest = max(newest, pub)
             new.append({
                 "id": sn.get("resourceId", {}).get("videoId", ""),

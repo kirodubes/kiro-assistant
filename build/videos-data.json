@@ -1,5 +1,5 @@
 {
-  "last_published": "2026-12-03T17:49:56Z",
+  "last_published": "2026-12-20T09:29:26Z",
   "videos": {
     "--PJ5MxTTE8": {
       "cls": "caps",
@@ -82,13 +82,6 @@
       "title": "Kiro 045 : Kiro ISO v26.05.01 - what is new  - 8/8 - oh-my-chadwm",
       "website": false
     },
-    "11UVSYelfY0": {
-      "cls": "caps",
-      "id": "11UVSYelfY0",
-      "published": "2026-11-08T08:21:39Z",
-      "summary": "In this video 0:00 Kiro Atelier showcase 0:24 Drop a photo, get a painting 0:32 Nude figure studies, full screen 0:59 From photo to wall-worthy painting 1:24 A crayon and chalk look 1:48 Same photo, different settings 2:07 Light on the skin 2:13 Where to get it Kiro Atelier is\u2026",
-      "title": "KIRO 213 : Kiro Atelier showcase: AI figure painting, from photo to fine art on your own PC"
-    },
     "13uwp_pAJHs": {
       "cls": "low",
       "id": "13uwp_pAJHs",
@@ -119,6 +112,13 @@
       "summary": "In this one I sit inside a freshly built Kiro ISO and show you the Kiro ISO builder from the inside, recording live on the running system while I put together another custom build. The whole idea here is choice. The ISO builder lets you swap the kernel: this build ships with the\u2026",
       "title": "KIRO 075 : Kiro Iso Builder - Choosing Cachyos Bore and Xanmod edge v3 - live environment",
       "website": false
+    },
+    "1P2hU3EEXL8": {
+      "cls": "caps",
+      "id": "1P2hU3EEXL8",
+      "published": "2026-12-19T10:19:33Z",
+      "summary": "Get KiroTux Dusk on Ko-fi: https://ko-fi.com/s/37b52d39f1 Merry Christmas! Another Christmas present from us to you: KiroTux Dusk, the sixteenth KiroTux edition and the eighth one on an X11 tiling window manager, ready to install. KiroTux Dusk is a ready-to-install Arch Linux\u2026",
+      "title": "KIROTUX 046 : KiroTux Dusk: the dwm fork you set up in one text file, with 230 looks one click away"
     },
     "1Pky-nm7jBM": {
       "cls": "low",
@@ -262,13 +262,6 @@
       "summary": "A quick look at a brand new package for Kiro: Kiro hyprland Dwm. In this one I walk you through my dual-screen setup running Highland DWM. You get a menu button right where the workspace icons live, and the HQ bar keeps everything organised \u2014 workspaces 1 to 10 on the left\u2026",
       "title": "KIRO 155 : Kiro-hyprland-dms has been released - Dank Material Shell"
     },
-    "4w_TSpfoxOE": {
-      "cls": "caps",
-      "id": "4w_TSpfoxOE",
-      "published": "2026-11-19T16:07:14Z",
-      "summary": "In this video 0:00 What Kiro Atelier does 0:29 You need an NVIDIA card 0:40 The output folder: 13.5 GB of paintings 1:19 Sci-fi and surreal wallpapers 1:54 Styles from art history 2:14 Where to find Kiro Atelier 2:37 KA Check: will it run on your PC? 2:59 The wallpaper packs\u2026",
-      "title": "KIRO 225 : AI wallpaper painter: what Kiro Atelier made from my photos and wallpapers + promo"
-    },
     "4zv7FIuFL7g": {
       "cls": "caps",
       "id": "4zv7FIuFL7g",
@@ -284,12 +277,33 @@
       "summary": "Meet the new Ohmychadwm Tweak Tool, the free app that lets you theme and set up your Ohmychadwm desktop in a few clicks. It grew out of the old Ohmychadwm appearance app and is built on the same idea as the premium apps that come with the KiroTux ISOs. Something old, something\u2026",
       "title": "KIRO 189 : Ohmychadwm Tweak Tool: 45 themes, one-click wallpapers and dual-monitor setup"
     },
+    "5FintfQCnHs": {
+      "cls": "caps",
+      "id": "5FintfQCnHs",
+      "published": "2026-12-17T11:44:51Z",
+      "summary": "Get it here: https://ko-fi.com/s/495fed0637 Merry Christmas! Another Christmas present from us to you: KiroTux Bspwm, the tenth KiroTux edition and the second one on an X11 tiling window manager, ready to install. KiroTux Bspwm is a ready-to-install Arch Linux ISO with the Bspwm\u2026",
+      "title": "KIROTUX 032 : KiroTux Bspwm: the tiling desktop with 230 looks, each one click away"
+    },
+    "5Jv7mAdn0B4": {
+      "cls": "caps",
+      "id": "5Jv7mAdn0B4",
+      "published": "2026-12-09T17:05:15Z",
+      "summary": "In this video I install Kiro Budgie in German. I built the ISO myself with the Kiro ISO Builder (KIB), picked German in the Calamares installer, and after the first boot we look at what is translated and what isn't. Build your own Kiro ISO The Kiro ISO Builder is an app we\u2026",
+      "title": "KIRO 238 : Kiro Budgie ISO built with Kiro ISO Builder, installed in German"
+    },
     "5XrcXFwdyZM": {
       "cls": "caps",
       "id": "5XrcXFwdyZM",
       "published": "2026-06-21T04:20:29Z",
       "summary": "The Kiro ISO Builder just learned a new trick: when you pick a desktop environment, it can now show you extra options made just for that desktop. KDE Plasma is the first experiment, and in this tutorial I walk through what that looks like end to end. Launch the builder with KIB\u2026",
       "title": "KIRO 117 : Build a custom KDE Plasma ISO: per-desktop options in the Kiro ISO Builder"
+    },
+    "5nJesHx9jRE": {
+      "cls": "caps",
+      "id": "5nJesHx9jRE",
+      "published": "2026-12-16T08:40:39Z",
+      "summary": "Merry Christmas! Another Christmas present from us to you: KiroTux awesome, the ninth KiroTux edition and the first one on a tiling window manager, ready to install. KiroTux awesome is a ready-to-install Arch Linux ISO with the awesome window manager, set up the Kiro way and\u2026",
+      "title": "KIROTUX 029 : KiroTux awesome: the tiling desktop with 230 looks, each one click away"
     },
     "5oEH5XjMmpU": {
       "cls": "caps",
@@ -320,6 +334,13 @@
       "summary": "Surpa is a new, free icon theme for KDE Plasma and XFCE. The name says what it is: PAper + SURfn. You get the clean Paper icon theme, and every icon Paper is missing is filled in from Surfn, so no more blank or generic app icons. It started with a user's idea on the Kiro GitHub\u2026",
       "title": "KIRO 203 : Surpa: Free Icon Theme for KDE Plasma and XFCE, Paper Icons Completed With Surfn"
     },
+    "68pqq9aDxYk": {
+      "cls": "caps",
+      "id": "68pqq9aDxYk",
+      "published": "2026-12-20T20:33:21Z",
+      "summary": "Gaming on Linux, made easy: the new Gaming Tweak Tool (GTT) sets up Steam and GameMode on Kiro and on Arch Linux for you. It started as an idea on our GitHub Discussions, and with the Christmas holidays coming, many of us have a little more time to play. So here it is. How to\u2026",
+      "title": "KIROTUX 059 : Gaming Tweak Tool: set up Steam and GameMode on Kiro, free and Premium"
+    },
     "6BQmNaUJv40": {
       "cls": "caps",
       "id": "6BQmNaUJv40",
@@ -333,6 +354,20 @@
       "published": "2026-06-14T12:42:24Z",
       "summary": "Only for early adopters - starting with the ISO v26.06.14 - that is the default This one is mainly for everyone who already adopted Kiro and has been rolling for a few weeks \u2014 but if you are brand new, you get a full tour too. I install Kiro fresh in VirtualBox from an earlier\u2026",
       "title": "KIRO 106 : Kiro now signs its packages \u2014 enabling verification - only for early adopters"
+    },
+    "7FMUVV0QuHs": {
+      "cls": "caps",
+      "id": "7FMUVV0QuHs",
+      "published": "2026-12-19T11:18:39Z",
+      "summary": "KiroTux Dusk on three real screens: a tour of the Dusk tiling window manager and its premium settings app, with a brand-new page that decides which workspace goes on which screen. Dusk is the dwm fork by bakkeby, and it is great on more than one monitor. Your workspaces, your\u2026",
+      "title": "KIROTUX 047 : KiroTux Dusk on three screens: workspaces per screen and 230 looks"
+    },
+    "7SmpQxkf9k4": {
+      "cls": "caps",
+      "id": "7SmpQxkf9k4",
+      "published": "2026-12-18T14:36:17Z",
+      "summary": "A preview of all 100 paintings in Kiro Atelier Wallpaper Pack 4, two seconds each. Every one is 3840 pixels wide and comes from a different picture, painted by Kiro Atelier in 9 of its premium styles: Dreamscape, Palette Knife, Psychedelic, Shadow Box, Layered Paper, Art Deco,\u2026",
+      "title": "KIRO 246 : Kiro Atelier Wallpapers Pack 4: 100 AI paintings in 4K (preview)"
     },
     "7SmwRdQqht8": {
       "cls": "caps",
@@ -356,19 +391,19 @@
       "summary": "Thank you for being a member. This is the full, unhurried build, and it exists because of you. Today we build the Fish Tweak Tool (FTT) out in the open, no script and no cuts, just the real work of turning rough ideas into a working graphical tool for the Fish shell. FTT is the\u2026",
       "title": "KIRO 141 : MEMBER - Fish Tweak Tool: a GUI for Fish prompts, git abbreviations and Starship"
     },
+    "8rfM1ulPU9w": {
+      "cls": "caps",
+      "id": "8rfM1ulPU9w",
+      "published": "2026-12-09T19:52:25Z",
+      "summary": "Are you a fan of the awesome window manager? Then you can build your own Kiro Awesome ISO with the Kiro ISO Builder. Pick awesome, skip all the other desktops, add the extras you like, build, and boot it. In this video I take a quick tour of the installed system: the\u2026",
+      "title": "KIRO 241 : Kiro Awesome ISO with Kiro ISO Builder: keybindings, apps and themes in ATT"
+    },
     "8wZdRvPMFXQ": {
       "cls": "caps",
       "id": "8wZdRvPMFXQ",
       "published": "2026-10-09T08:19:23Z",
       "summary": "Hyprland ricing on KiroTux, the lean Wayland ISO with Hyprland and DankMaterialShell (DMS) ready from the first boot. In this video we explore, tweak and theme the desktop: wallpapers, dynamic Material You colors, bar styles, the dock, the launcher, weather, workspaces and much\u2026",
       "title": "KIROTUX 005 : Rice Hyprland with DankMaterialShell on KiroTux: wallpapers, colors, dock and more"
-    },
-    "8y6mr6rX9F4": {
-      "cls": "caps",
-      "id": "8y6mr6rX9F4",
-      "published": "2026-11-13T18:00:25Z",
-      "summary": "Surrealist AI wallpapers (style=dreamscape), painted by Kiro Atelier. No human hand painted these: Kiro Atelier takes the wallpapers you already have and repaints them one by one, here in a surreal style. In this short clip you see it working through a queue of thousands of\u2026",
-      "title": "KIRO 218 : Surrealist AI wallpapers with Kiro Atelier: a full day of painting, thousands of results"
     },
     "98RYd5UtqgQ": {
       "cls": "low",
@@ -393,12 +428,26 @@
       "title": "Kiro Reborn - Liquorix + PipeWire + System Tweaks, Built Alongside Claude",
       "website": false
     },
+    "9G4XTK5zOqU": {
+      "cls": "caps",
+      "id": "9G4XTK5zOqU",
+      "published": "2026-12-19T20:58:37Z",
+      "summary": "Meet KiroTux Xmonad, a brand-new KiroTux edition built with Claude: the Xmonad tiling window manager, written in Haskell, on a ready-to-install Arch Linux ISO. This video tours the desktop and its premium settings app, Kiro TWM Tweak Tool Premium, on three real screens. The\u2026",
+      "title": "KIROTUX 051 : KiroTux Xmonad premium tour: Haskell tiling, 230 one-click looks and three screens"
+    },
     "9QLOKCNtryg": {
       "cls": "caps",
       "id": "9QLOKCNtryg",
       "published": "2026-11-20T19:48:52Z",
       "summary": "There is no sound in this video. A tour of all 18 looks on the new Themes page of Ohmychadwm Tweak Tool. Each look is a full design on its own Kiro Atelier painting, and one click sets: - the wallpaper - the bar colours and the window border colour and width - the GTK theme,\u2026",
       "title": "KIRO 229 : All 18 one-click looks in Ohmychadwm Tweak Tool, login screen included - mute"
+    },
+    "9foez0xDYOQ": {
+      "cls": "caps",
+      "id": "9foez0xDYOQ",
+      "published": "2026-12-17T20:50:54Z",
+      "summary": "KiroTux Bspwm on real metal, three screens: a tour of the newest KiroTux edition, the Bspwm tiling window manager set up the Kiro way, and the premium settings app that makes it yours without touching a config file. Another Christmas present from us to you. What you get the\u2026",
+      "title": "KIROTUX 036 : KiroTux Bspwm on three screens: 230 looks, drag-and-drop displays and a dock"
     },
     "9kilmj_GPMY": {
       "cls": "caps",
@@ -437,6 +486,13 @@
       "summary": "info ==========Sharing knowledge on Youtube/Github========== Kiro : https://sourceforge.net/projects/kiro/files/ Github : https://github.com/kirodubes Youtube : https://www.youtube.com/erikdubois Github : https://github.com/erikdubois ==========Support Erik Dubois==========",
       "title": "Kiro 027 : Kiro 25.12.01 ISO - what is new",
       "website": false
+    },
+    "AWYml3wWs94": {
+      "cls": "caps",
+      "id": "AWYml3wWs94",
+      "published": "2026-12-17T18:18:56Z",
+      "summary": "Get KiroTux i3 on Ko-fi: https://ko-fi.com/s/68b8a55411 Merry Christmas! Another Christmas present from us to you: KiroTux i3, the twelfth KiroTux edition and the fourth one on an X11 tiling window manager, ready to install. KiroTux i3 is a ready-to-install Arch Linux ISO with\u2026",
+      "title": "KIROTUX 035 : KiroTux i3: the tiling desktop with 230 looks, each one click away"
     },
     "AfajqlpXv5I": {
       "cls": "caps",
@@ -538,6 +594,13 @@
       "summary": "herbstluftwm on Arch Linux, installed in one click. If you enjoy tiling window managers on X11, here is the newest one added to Archlinux Tweak Tool - herbstluftwm, hlwm for short. No black boxes, no manual config wrangling: install it, log in, and it just works. Installing it\u2026",
       "title": "KIRO 159 : Herbstluftwm on Arch - one-click Install with Archlinux Tweak Tool or ATT"
     },
+    "DAND4jke-RI": {
+      "cls": "caps",
+      "id": "DAND4jke-RI",
+      "published": "2026-12-15T08:08:57Z",
+      "summary": "KiroTux XFCE is here: the newest KiroTux edition, a ready-to-install Arch Linux ISO with the XFCE desktop and 230 themes, each one click away. It is the first of several ISOs we release over the Christmas holidays, the time of year when we all have a little more time. Get\u2026",
+      "title": "KIRO 244 : KiroTux XFCE released: 230 themes in one click, seasonal looks and a lean install"
+    },
     "DajI2eOx0V4": {
       "cls": "caps",
       "id": "DajI2eOx0V4",
@@ -622,6 +685,13 @@
       "summary": "Celestial Theme Forge is a GTK4 app for Arch Linux that turns any color you pick into a complete desktop theme. Pick a hex code, drag a slider, or grab a color straight off your screen with the eyedropper, give it a name, and the app generates, builds and installs the theme into\u2026",
       "title": "KIRO 161 : Celestial Theme Forge: build a GTK theme in any color you want on Arch Linux"
     },
+    "F1seNC9tF9w": {
+      "cls": "caps",
+      "id": "F1seNC9tF9w",
+      "published": "2026-12-18T13:00:19Z",
+      "summary": "Get KiroTux Ohmychadwm on Ko-fi: https://ko-fi.com/s/cdd60dc23c Merry Christmas! Another Christmas present from us to you: KiroTux Ohmychadwm, the fourteenth KiroTux edition and the sixth one on an X11 tiling window manager, ready to install. KiroTux Ohmychadwm is a\u2026",
+      "title": "KIROTUX 039 : KiroTux Ohmychadwm: Kiro's own tiling desktop with 230 looks, each one click away"
+    },
     "F6evPtVfr6E": {
       "cls": "caps",
       "id": "F6evPtVfr6E",
@@ -680,6 +750,13 @@
       "summary": "Kiro installeren en instellen, in het Nederlands (Vlaams) uitgelegd. We installeren Kiro met XFCE als standaarddesktop en Ohmychadwm als tiling window manager, doen de eerste update, beheren onze kernels en passen de desktop aan. Ideaal als je Linux wil leren zonder je door\u2026",
       "title": "KIRO 195 : Kiro installeren in het Nederlands: XFCE, Ohmychadwm - nieuwe talen in onze apps"
     },
+    "Gth11488m1s": {
+      "cls": "caps",
+      "id": "Gth11488m1s",
+      "published": "2026-12-15T06:30:32Z",
+      "summary": "Merry Christmas! This is our Christmas present to you: KiroTux XFCE, the newest KiroTux edition, ready to install. More Christmas presents to follow. Get it here: https://ko-fi.com/s/fa65c1dbc5 KiroTux XFCE is a ready-to-install Arch Linux ISO with the XFCE desktop, made\u2026",
+      "title": "KIROTUX 027 : Kirotux XFCE released - new iso - Limine - make Kiro lean in Calamares - 230 themes"
+    },
     "HInkCKhkxsM": {
       "cls": "low",
       "id": "HInkCKhkxsM",
@@ -718,6 +795,20 @@
       "summary": "A new ArchLinux Tweak Tool (ATT) update is out, and it brings a whole batch of fresh icon themes. Update your system and you will find them waiting for you. The idea behind this release is simple but powerful: an icon theme is not only about your folders. You can mix the\u2026",
       "title": "KIRO 123 : New icon themes in ArchLinux Tweak Tool: mix app and folder icons your way"
     },
+    "I6d_LNh-FkE": {
+      "cls": "caps",
+      "id": "I6d_LNh-FkE",
+      "published": "2026-12-20T16:11:23Z",
+      "summary": "Become a member to watch the full build: https://www.youtube.com/@erikdubois/join This is the first 10 minutes. Getting Steam to work on Arch Linux means multilib, the right 32-bit graphics drivers and a few fixes people run into again and again. In this video I build a\u2026",
+      "title": "KIROTUX 057 : teaser - Building a gaming app with Claude Code: Gaming Tweak Tool gets Steam on Kiro"
+    },
+    "IgS8qDJTgE8": {
+      "cls": "caps",
+      "id": "IgS8qDJTgE8",
+      "published": "2026-12-20T11:53:06Z",
+      "summary": "ecome a member to watch the full build: https://www.youtube.com/@erikdubois/join This is the first 10 minutes. KiroTux Xmonad started as a viewer request. In this video Claude Code, my AI assistant, builds it with me: a new tiling window manager edition, from the first prompt to\u2026",
+      "title": "KIROTUX 055 : teaser - Building KiroTux Xmonad with Claude Code: from viewer request to tested ISO"
+    },
     "Igz7gAPWQNA": {
       "cls": "caps",
       "id": "Igz7gAPWQNA",
@@ -747,6 +838,13 @@
       "summary": "The Budgie desktop is the last one standing in this round of testing the custom Kiro ISO. After GNOME, MATE, Plasma, XFCE and Cinnamon, every desktop has been built and installed, so this run is all about Budgie and about what happens when one thing refuses to behave. We start\u2026",
       "title": "KIRO 084 : Budgie desktop on a custom Kiro ISO: LibreOffice and a Calamares bug to chase",
       "website": false
+    },
+    "JaewpGOlyNk": {
+      "cls": "caps",
+      "id": "JaewpGOlyNk",
+      "published": "2026-12-19T14:08:07Z",
+      "summary": "Get KiroTux Herbstluftwm on Ko-fi: https://ko-fi.com/s/81705bfaec Merry Christmas! Another Christmas present from us to you: KiroTux Herbstluftwm, the seventeenth KiroTux edition and the ninth one on an X11 tiling window manager, ready to install. All KiroTux editions and more\u2026",
+      "title": "KIROTUX 048 : KiroTux Herbstluftwm: cut your screen into frames, with 230 looks one click away"
     },
     "JjtW67i1Iyw": {
       "cls": "low",
@@ -833,6 +931,13 @@
       "summary": "",
       "title": "KIROTUX 014 : KiroTux Wayfire - real metal - ricing - wobbly windows, 3D cube, premium settings app"
     },
+    "L8sTMu_tess": {
+      "cls": "caps",
+      "id": "L8sTMu_tess",
+      "published": "2026-12-19T06:39:27Z",
+      "summary": "Workspace labels are coming to the awesome window manager on KiroTux. Icons, plain numbers or dots: you pick a style in the Kiro TWM Tweak Tool Premium and the bar changes straight away. No digging through rc.lua, no theme files to edit by hand. It started with a viewer's\u2026",
+      "title": "KIROTUX 044 : Awesome workspace labels: icons, numbers or dots in one click"
+    },
     "LGQI1kDiqvc": {
       "cls": "caps",
       "id": "LGQI1kDiqvc",
@@ -856,6 +961,13 @@
       "summary": "Install Arch Linux the easy way. This is a complete installation walkthrough of the new Kiro ISO (v26.06.01) \u2014 from the website and download, through verifying the ISO and creating a bootable USB, all the way through the Calamares installer and your first boot. If you've wanted\u2026",
       "title": "KIRO 037 : Install Arch Linux the Easy Way: Full Kiro ISO Walkthrough and First Boot",
       "website": true
+    },
+    "Li-SCMJPb6Y": {
+      "cls": "caps",
+      "id": "Li-SCMJPb6Y",
+      "published": "2026-12-17T16:22:31Z",
+      "summary": "KiroTux Qtile on real metal: an NVIDIA GeForce RTX 2060 with the latest NVIDIA drivers, three screens, and the Qtile tiling window manager set up the Kiro way. No virtual machine this time. In this video you see what you get after the install, from the 230 looks to a dock that\u2026",
+      "title": "KIROTUX 034 : KiroTux Qtile on real metal: NVIDIA, three screens, 230 looks and a dock"
     },
     "LyqKmXHDjhE": {
       "cls": "caps",
@@ -925,6 +1037,20 @@
       "title": "Kiro 017 : Installing Kiro with GRUB rather than with Systemd-boot",
       "website": false
     },
+    "N-Mp_SKxANo": {
+      "cls": "caps",
+      "id": "N-Mp_SKxANo",
+      "published": "2026-12-18T19:21:05Z",
+      "summary": "KiroTux Chadwm is here: a ready-to-install Arch-based ISO with the Chadwm tiling window manager, set up the Kiro way, plus its own premium settings app. In this tour I install it in French and walk you through the desktop, the keys and every page of Kiro TWM Tweak Tool Premium.\u2026",
+      "title": "KIROTUX 041 : KiroTux Chadwm premium app tour: one-click themes and Kiro Atelier wallpapers"
+    },
+    "N6pJy9YbRh0": {
+      "cls": "caps",
+      "id": "N6pJy9YbRh0",
+      "published": "2026-12-09T17:32:43Z",
+      "summary": "Build your own Linux ISO with the Cinnamon desktop, then install it in French. In this video I build a Kiro Cinnamon ISO with the Kiro ISO Builder, boot it in VirtualBox, install it with Calamares in French and play around with the installed desktop: resolution, themes, a\u2026",
+      "title": "KIRO 239 : Kiro Cinnamon ISO built with Kiro ISO Builder, installed in French with Calamares"
+    },
     "NFbaVvGN8P8": {
       "cls": "caps",
       "id": "NFbaVvGN8P8",
@@ -977,6 +1103,13 @@
       "title": "KIRO 004 : How to Set Default Apps in Linux \u2014 Fix the Wrong Program Opening Files (mimeapps.list)",
       "website": false
     },
+    "NwJLKNpUrt4": {
+      "cls": "caps",
+      "id": "NwJLKNpUrt4",
+      "published": "2026-12-20T20:55:43Z",
+      "summary": "Get Gaming Tweak Tool Premium on Ko-fi: https://ko-fi.com/s/e7acaa7bfb Merry Christmas! Another Christmas present from us to you: Gaming Tweak Tool Premium, gaming on Arch Linux set up for you. All KiroTux editions and apps in the shop: https://ko-fi.com/erikdubois/shop The free\u2026",
+      "title": "KIRO 247 : Gaming Tweak Tool Premium: gaming on Arch Linux, set up for you"
+    },
     "O-_sEIN865U": {
       "cls": "caps",
       "id": "O-_sEIN865U",
@@ -1022,6 +1155,13 @@
       "published": "2026-06-27T09:09:27Z",
       "summary": "Become a member to watch the full build: https://www.youtube.com/@ErikDubois/join This is the first 10 minutes. In this session I build Fish Tweak Tool \u2014 a complete GTK4 GUI for configuring the Fish shell \u2014 live with Claude Code, from an empty repo to a signed package you can\u2026",
       "title": "KIRO 137 : teaser - Building Fish Tweak Tool with Claude Code - 2 hours in MEMBERS video"
+    },
+    "PSfsGzCBs2A": {
+      "cls": "caps",
+      "id": "PSfsGzCBs2A",
+      "published": "2026-12-20T09:29:26Z",
+      "summary": "go get it @ https://ko-fi.com/s/1c4480bbdb KiroTux Cinnamon is a Linux Mint style Cinnamon desktop on a rolling Arch Linux base: the same design, the same apps and the same feel, with its own premium settings app on Ctrl+Alt+H. In this tour I show you what is on it and how you\u2026",
+      "title": "KIROTUX 053 : KiroTux Cinnamon: the Linux Mint look and apps, plus a premium app with 230 looks"
     },
     "PhShyJtTMBE": {
       "cls": "low",
@@ -1076,6 +1216,13 @@
       "title": "Kiro 035 : Installing Kiro ISO v26.02.01 - arcolinux-nemesis",
       "website": false
     },
+    "QllpmAciDns": {
+      "cls": "caps",
+      "id": "QllpmAciDns",
+      "published": "2026-12-20T11:57:33Z",
+      "summary": "Thank you for being a member. Your support makes these long tutorials possible. Here is the whole hour: Claude Code, my AI assistant, builds KiroTux Xmonad with me, from the first prompt to an ISO tested on real metal. Why Xmonad KiroTux now has X11 editions as well as Wayland\u2026",
+      "title": "KIROTUX 056 : MEMBER - Building KiroTux Xmonad with Claude Code: from viewer request to tested ISO"
+    },
     "Qtp0QKX3qIQ": {
       "cls": "caps",
       "id": "Qtp0QKX3qIQ",
@@ -1099,6 +1246,13 @@
       "title": "KIRO 010 : Kiro Linux enables firewalld by default: Sensible Arch Linux security",
       "website": true
     },
+    "RUny72kucbA": {
+      "cls": "caps",
+      "id": "RUny72kucbA",
+      "published": "2026-12-21T10:42:29Z",
+      "summary": "Thank you for being a member. This is the full build, from the first prompt to a live website. My Claude Code usage was almost gone, with the reset still days away. So Claude Code wrote a handoff document and GitHub Copilot, running Claude Sonnet, took over. The job: a complete\u2026",
+      "title": "KIRO 250 : MEMBER - Ohmychadwm tutorial website with Copilot and Claude Sonnet, live in 80 min"
+    },
     "RmBLVqTj_AQ": {
       "cls": "low",
       "id": "RmBLVqTj_AQ",
@@ -1113,6 +1267,13 @@
       "published": "2026-07-02T10:53:48Z",
       "summary": "What you see here can be installed with kiro-niri This is the second of two Niri videos. The first covered Erik's own build, Oh My Niri \u2014 his personal take on tiling with Niri, the default look and feel. This one covers the other option installed alongside it: Noctalia, a shell\u2026",
       "title": "KIRO 148 : Noctalia on Niri: A Complete Desktop Shell"
+    },
+    "S3im-0HzG5E": {
+      "cls": "caps",
+      "id": "S3im-0HzG5E",
+      "published": "2026-12-19T07:12:08Z",
+      "summary": "KiroTux Dusk is in the making. A quick 30-second look at the next KiroTux edition: the dusk tiling window manager, with the Kiro TWM Tweak Tool Premium app on Ctrl+Alt+H. Workspace labels, your way Open the premium app with Ctrl+Alt+H and go to the Workspace labels page. Pick a\u2026",
+      "title": "KIROTUX 045 : KiroTux Dusk is on its way: pick your own workspace labels"
     },
     "SM68-fNA7KQ": {
       "cls": "caps",
@@ -1129,12 +1290,12 @@
       "title": "KIRO 063 : Release notes for every Kiro ISO \u2014 see what changed",
       "website": false
     },
-    "SzvKJDod7UU": {
+    "SqJ6q8agzf4": {
       "cls": "caps",
-      "id": "SzvKJDod7UU",
-      "published": "2026-11-08T08:23:19Z",
-      "summary": "In this video 0:00 One photo, many paintings 0:14 Right-click, Set as wallpaper 0:24 Alt+F: a Variety favourite 0:44 Odd details? Paint it again 1:04 Variations and AI fingers 1:31 A different style altogether 1:45 Profiles, settings, your own style text 2:16 Watercolour from\u2026",
-      "title": "KIRO 214 : Kiro Atelier: one photo, many AI paintings, each one a wallpaper with a right-click"
+      "id": "SqJ6q8agzf4",
+      "published": "2026-12-18T15:10:59Z",
+      "summary": "Ohmychadwm is my favourite desktop and Kiro's own tiling window manager. In this video I give you a tour of KiroTux Ohmychadwm on real metal with three screens: the keybindings, the languages, the displays, 230 looks and app placement, all from one settings app. Kiro's own\u2026",
+      "title": "KIROTUX040 : KiroTux Ohmychadwm tour: 230 looks, three screens and app placement in one app"
     },
     "T95OzOCZhVs": {
       "cls": "caps",
@@ -1193,6 +1354,13 @@
       "published": "2026-06-15T05:10:21Z",
       "summary": "ArchLinux Tweak Tool (ATT) can now change your system language and locale long after the install is finished. Pick a new language, apply it, and your desktop comes back translated \u2014 no reinstall, no hand-editing config files. This one started as a user idea. After about ten\u2026",
       "title": "KIRO 109 : Change your system language and locale after install with ArchLinux Tweak Tool"
+    },
+    "UC_6f2P3P5A": {
+      "cls": "caps",
+      "id": "UC_6f2P3P5A",
+      "published": "2026-12-09T18:27:21Z",
+      "summary": "Build your own Kiro MATE ISO with the Kiro ISO Builder (KIB), install it in VirtualBox and take a first look at the MATE desktop, this time in Spanish. The fourth video in the series, after GNOME in Italian, Budgie in German and Cinnamon in French. Pick the packages you want,\u2026",
+      "title": "KIRO 240 : Kiro Mate ISO built with Kiro ISO Builder, installed in Spanish: Calamares to desktop"
     },
     "UH56Z2-Z9t0": {
       "cls": "caps",
@@ -1330,6 +1498,13 @@
       "title": "KIRO 073 : Installing Kiro on older computers with Grub is already possible - but ... - Claude AI",
       "website": false
     },
+    "WBUEPltqfuA": {
+      "cls": "caps",
+      "id": "WBUEPltqfuA",
+      "published": "2026-12-20T16:15:41Z",
+      "summary": "Thank you for being a member. This is the full build: from the first question to Steam running on real hardware, in about an hour and a half. Getting Steam to work on Arch Linux means multilib, the right 32-bit graphics drivers and a few fixes people run into again and again. In\u2026",
+      "title": "KIROTUX 058 : MEMBER - Building a gaming app with Claude Code: Gaming Tweak Tool gets Steam on Kiro"
+    },
     "X75-NhBAZzo": {
       "cls": "caps",
       "id": "X75-NhBAZzo",
@@ -1368,12 +1543,12 @@
       "summary": "Today marks the birth of a brand-new tool: the Fish Tweak Tool (FTT), the Fish-shell companion to the ArchLinux Tweak Tool (ATT). If you live in the Fish shell, FTT gives you one calm place to shape it - prompts, plugins, themes and your greeting - either with one click or one\u2026",
       "title": "KIRO 139 : Fish Tweak Tool: one-click Fish shell prompts, plugins and themes on Kiro"
     },
-    "Xt2BHmbt2GI": {
+    "XkmEbBrlcmY": {
       "cls": "caps",
-      "id": "Xt2BHmbt2GI",
-      "published": "2026-11-07T22:06:25Z",
-      "summary": "In this video 0:00 Why your wallpaper matters 0:53 Feeding pictures with Variety and Wallhaven 3:25 Drop a picture, pick a profile 4:39 Set as wallpaper from the list 5:05 Strength series: five variations 6:23 Paint in other styles, side by side 7:30 Duplicate check saves GPU\u2026",
-      "title": "KIRO 211 : Kiro Atelier in action: turn any wallpaper into a painting on Arch Linux"
+      "id": "XkmEbBrlcmY",
+      "published": "2026-12-18T14:35:35Z",
+      "summary": "A preview of all 100 paintings in Kiro Atelier Wallpaper Pack 3, two seconds each. Every one is 3840 pixels wide and comes from a different picture, painted by Kiro Atelier in 9 of its premium styles: Palette Knife, Shadow Box, Dreamscape, Layered Paper, Psychedelic, Art Deco,\u2026",
+      "title": "KIRO 245 : Kiro Atelier Wallpapers Pack 3: 100 AI paintings in 4K (preview)"
     },
     "Xt4hn5ZO8HY": {
       "cls": "caps",
@@ -1389,6 +1564,13 @@
       "summary": "Google Antigravity is Google's new AI IDE \u2014 the coding tool stepping in where Gemini left off \u2014 and you can now install it on Kiro straight from the ArchLinux Tweak Tool (ATT) with a single click. This one came from you. A member of the community posted on the Discussions board\u2026",
       "title": "KIRO 068 : Google Antigravity on Kiro: install Google's new AI in one click",
       "website": false
+    },
+    "Y9okyI2LPbo": {
+      "cls": "caps",
+      "id": "Y9okyI2LPbo",
+      "published": "2026-12-21T07:57:29Z",
+      "summary": "I would appreciate input from your end. Gaming on Linux, made easy: a tour of the latest Gaming Tweak Tool Premium. Steam ready in a few clicks, a selection of well-known Linux games, launchers like Lutris and Heroic, MangoHud, Steam launch options, and a brand-new system\u2026",
+      "title": "KIRO 248 : Gaming Tweak Tool Premium tour: Steam, games, MangoHud and a full-screen monitor"
     },
     "YH12GwrES6I": {
       "cls": "low",
@@ -1443,6 +1625,13 @@
       "summary": "Burning an ISO to a USB stick can feel daunting the first time, but it does not have to be. In this short tutorial we make a bootable USB stick with USB Image Writer, a small graphical tool from the Linux Mint team that has worked without fault for over ten years. On Kiro this\u2026",
       "title": "KIRO 102 : Burn an ISO to a bootable USB stick with Mintstick USB Image Writer"
     },
+    "ZIYRQvEonIU": {
+      "cls": "caps",
+      "id": "ZIYRQvEonIU",
+      "published": "2026-12-22T21:19:00Z",
+      "summary": "NixOS with the Kiro desktop, ready at your first login. Kiro-NixOS brings Ohmychadwm, our tiling window manager, and Xfce together on one ISO, on top of a real NixOS system: declarative, reproducible and reliable. HOW IT STARTED We have created around twenty ISOs by now, so I\u2026",
+      "title": "KIRO-NIXOS 001 : Kiro-NixOS: the Kiro desktop on NixOS with Ohmychadwm and Xfce, built with AI"
+    },
     "ZYQwwUAcOKo": {
       "cls": "caps",
       "id": "ZYQwwUAcOKo",
@@ -1467,13 +1656,6 @@
       "title": "Edu 066 : ArchLinux Tweak Tool or ATT on Arcana or Kiro or Arch Linux - bspwm and awesome",
       "website": false
     },
-    "Zk7S7rP-vhA": {
-      "cls": "caps",
-      "id": "Zk7S7rP-vhA",
-      "published": "2026-11-08T07:52:40Z",
-      "summary": "What would your wallpapers look like as paintings? Here are 50 of them, made with Kiro Atelier on Arch Linux: mountains, abstract art, people and machines. No narration this time, just the paintings. Each one is labelled with the style that made it. Ten styles appear: Impasto,\u2026",
-      "title": "KIRO 212 : Kiro Atelier - 50 wallpapers turned into paintings on Arch Linux - NO SOUND"
-    },
     "ZnyOP97hflU": {
       "cls": "caps",
       "id": "ZnyOP97hflU",
@@ -1496,6 +1678,13 @@
       "summary": "Build your own Linux ISO from source. This is the first tutorial in the Build Kiro series, where we take the Kiro source and build the ISO ourselves \u2014 the exact same build you can run on your own machine. Kiro is more than an ISO. It is a learning project. The packages I put on\u2026",
       "title": "KIRO 069 : Build your own Kiro ISO on Arch Linux -BYOI",
       "website": false
+    },
+    "_YdEg1IEahU": {
+      "cls": "caps",
+      "id": "_YdEg1IEahU",
+      "published": "2026-12-19T15:10:00Z",
+      "summary": "Another KiroTux ISO is out: KiroTux Herbstluftwm (hlwm), an Arch Linux based tiling window manager desktop on X11. In this tour I open its premium settings app, Kiro TWM Tweak Tool Premium (Ctrl + Alt + H), and walk you through every page: one-click themes, seasonal looks,\u2026",
+      "title": "KIROTUX 049 : KiroTux Herbstluftwm premium app tour: one-click themes and Kiro Atelier wallpapers"
     },
     "_bt_TBrzaRM": {
       "cls": "caps",
@@ -1565,6 +1754,13 @@
       "title": "KIRO 026 : AI - Build all twm packages and push them to nemesis_repo in one run - script creation",
       "website": false
     },
+    "ah2WipNFpHQ": {
+      "cls": "caps",
+      "id": "ah2WipNFpHQ",
+      "published": "2026-12-21T10:45:35Z",
+      "summary": "Want to learn a tiling window manager? Ohmychadwm now has its own free tutorial website: a step-by-step course that takes you from the first install to making the desktop your own. It is reachable from kiroproject.be, and it was built in about 90 minutes with GitHub Copilot\u2026",
+      "title": "KIRO 251 : Learn Ohmychadwm step by step: free tutorial website built with Copilot in 90 minutes"
+    },
     "b3waf3UMx6o": {
       "cls": "caps",
       "id": "b3waf3UMx6o",
@@ -1603,6 +1799,13 @@
       "title": "KIRO 080 : Make a custom Kiro ISO with the ISO Builder \u2014 Cinnamon, i3 and Qtile",
       "website": true
     },
+    "bo4faE2QDk0": {
+      "cls": "caps",
+      "id": "bo4faE2QDk0",
+      "published": "2026-12-10T11:17:58Z",
+      "summary": "A new Kiro ISO: Kiro Qtile, built with the Kiro ISO Builder and installed in Portuguese. Qtile is a tiling window manager written and configured in Python, and on Kiro it comes ready to use, with every app already connected to a key. The series so far We have been building a\u2026",
+      "title": "KIRO 243 : Kiro Qtile ISO built with the Kiro ISO Builder, installed in Portuguese"
+    },
     "bxEJNO-bVck": {
       "cls": "low",
       "id": "bxEJNO-bVck",
@@ -1618,6 +1821,13 @@
       "summary": "# KIRO April 2026 Work Summary **KIRO** is Erik's personal Arch Linux ISO built exactly to his needs: Arch base + systemd-boot + Calamares + EXT4 + Xfce + chadwm. ## archlinux-tweak-tool-gtk4 (majority of time) - **Performance**: Lazy loading architecture \u2014 startup reduced from\u2026",
       "title": "Kiro 044 : Kiro ISO v26.05.01 - what is new  - 4/8 - edu-system-files",
       "website": false
+    },
+    "ccB1doMbPcw": {
+      "cls": "caps",
+      "id": "ccB1doMbPcw",
+      "published": "2026-12-17T21:19:25Z",
+      "summary": "One screen, ten workspaces. In this video I walk through KiroTux i3 on a single-screen machine: the i3 tiling window manager set up the Kiro way, with its own premium settings app on Ctrl+Alt+H. No config files to edit, just pages you click through. Ten screens for free i3 gives\u2026",
+      "title": "KIROTUX 037 : KiroTux i3 on one screen: 10 workspaces, 230 looks and your own app placement"
     },
     "ccp33Or9REE": {
       "cls": "caps",
@@ -1661,6 +1871,13 @@
       "summary": "A real look at how I use Claude Code as my coding assistant on an actual project \u2014 plan mode, auto mode, and the prompting habits that make an AI pair programmer genuinely useful instead of a token-burning toy. No staged demo: this is the live workflow, including the moments it\u2026",
       "title": "KIRO 047 : How I Use Claude Code as My Coding Assistant \u2014 Plan Mode, Auto Mode, Prompt Tips",
       "website": false
+    },
+    "dooNIRHfFJ4": {
+      "cls": "caps",
+      "id": "dooNIRHfFJ4",
+      "published": "2026-12-16T14:31:12Z",
+      "summary": "1.8 GB smaller than Kiro awesome is out, the newest present in our Christmas run of ISOs: a ready-to-install ISO with the awesome tiling window manager, set up the Kiro way, plus its own premium settings app. Here: a full encrypted install with Calamares and Limine, the first\u2026",
+      "title": "KIROTUX 030 : Install KiroTux awesome: encrypted Limine install and a tour of 230 looks"
     },
     "dq_hsoQaAWw": {
       "cls": "low",
@@ -1743,6 +1960,13 @@
       "summary": "Become a member to watch the full build: https://www.youtube.com/@ErikDubois/join This is the first 10 minutes. In this video I sit down with Claude AI and run an exploratory study before writing a single line of code. The idea: a GUI configuration tool for the fish shell, a\u2026",
       "title": "KIRO 126 : teaser - Fish Shell Tweak Tool: planning a GUI configurator with Claude AI - only 10 min"
     },
+    "g2ocf0NIw9Y": {
+      "cls": "caps",
+      "id": "g2ocf0NIw9Y",
+      "published": "2026-12-22T21:47:20Z",
+      "summary": "How do you install NixOS with a desktop that is ready at your first login? In this video we install Kiro-NixOS from start to finish, then log in and look around. NixOS is known for being declarative, reproducible and reliable, and Kiro-NixOS inherits those strengths because it\u2026",
+      "title": "KIRO-NIXOS 002 : Install Kiro-NixOS: Calamares, pick your apps, then a first look at Ohmychadwm"
+    },
     "g4F4uX-e-o0": {
       "cls": "caps",
       "id": "g4F4uX-e-o0",
@@ -1758,6 +1982,13 @@
       "title": "KIRO 059 : Theming and ricing on Kiro: one uniform look across every desktop",
       "website": false
     },
+    "gKHidNpQLcY": {
+      "cls": "caps",
+      "id": "gKHidNpQLcY",
+      "published": "2026-12-17T15:41:08Z",
+      "summary": "Get KiroTux Qtile on Ko-fi: https://ko-fi.com/s/be5994c992 Merry Christmas! Another Christmas present from us to you: KiroTux Qtile, the eleventh KiroTux edition and the third one on an X11 tiling window manager, ready to install. KiroTux Qtile is a ready-to-install Arch Linux\u2026",
+      "title": "KIROTUX 033 : KiroTux Qtile: the tiling desktop with 230 looks, each one click away"
+    },
     "gOxOG3icXOI": {
       "cls": "low",
       "id": "gOxOG3icXOI",
@@ -1772,6 +2003,13 @@
       "published": "2026-10-11T12:19:57Z",
       "summary": "Install KiroTux Niri DMS step by step: the Niri scrolling tiling Wayland compositor with DankMaterialShell (DMS), installed offline with Calamares, then a first tour of the desktop. Niri works differently from other window managers. Windows don't get squeezed into one screen.\u2026",
       "title": "KIROTUX 007: KiroTux Niri DMS installation: scrolling tiling Wayland with DankMaterialShell"
+    },
+    "gqQ8-VcGWsw": {
+      "cls": "caps",
+      "id": "gqQ8-VcGWsw",
+      "published": "2026-12-19T19:58:45Z",
+      "summary": "Get KiroTux Xmonad on Ko-fi: https://ko-fi.com/s/5ae9f3e0fb Merry Christmas! Another Christmas present from us to you: KiroTux Xmonad, the eighteenth KiroTux edition and the tenth one on an X11 tiling window manager, ready to install. All KiroTux editions and more in the shop:\u2026",
+      "title": "KIROTUX 050 : KiroTux Xmonad: tiling that arranges your windows, with 230 looks one click away"
     },
     "h0c39oX-Nl8": {
       "cls": "caps",
@@ -1794,6 +2032,13 @@
       "published": "2026-06-24T10:27:39Z",
       "summary": "First update then install with sudo pacman -S fastfetch-tweak-tool Fastfetch is the little system-info panel that greets you when you open a terminal, and most people never touch it because the config is hand-edited text. So we built the FastFetch Tweak Tool (FTT): a graphical\u2026",
       "title": "KIRO 124 : Customize fastfetch the easy way: a GUI tweak tool with presets, logos and images"
+    },
+    "hYishzjTkYc": {
+      "cls": "caps",
+      "id": "hYishzjTkYc",
+      "published": "2026-12-19T05:21:26Z",
+      "summary": "Change the Qtile workspace labels on KiroTux Qtile with one click. Dots, numbers, Roman numerals, letters, shapes, icons, words or Japanese numerals: pick the one you like, press Apply, and the bar changes. In so many videos I ask you to tell us what you need. This is what\u2026",
+      "title": "KIROTUX 043 : Qtile workspace labels: numbers, Roman numerals, icons or Japanese in one click"
     },
     "hih5c0BQDMA": {
       "cls": "caps",
@@ -1861,6 +2106,13 @@
       "summary": "GitHub Discussions gives a Linux community one free place to talk, and in this video I move the Kiro community onto it to replace the old Telegram and Discord channels. No bots to maintain, no spammers and trollers to chase, and every idea stays searchable instead of scrolling\u2026",
       "title": "KIRO 023 : GitHub Discussions for the Kiro Linux Community: One Free Home to Share Ideas and Grow",
       "website": true
+    },
+    "k6kQwT1IFLA": {
+      "cls": "caps",
+      "id": "k6kQwT1IFLA",
+      "published": "2026-12-15T08:53:36Z",
+      "summary": "Install KiroTux XFCE with me, then take a tour of its premium settings app. KiroTux XFCE is the newest KiroTux edition: a ready-to-install Arch Linux ISO with the XFCE desktop and 230 themes, each one a single click. It is our Christmas present to you. XFCE has been rock solid\u2026",
+      "title": "KIROTUX 028 : Install KiroTux XFCE: Calamares Extras page, seasonal looks and the premium app"
     },
     "kHV06IDmUx4": {
       "cls": "caps",
@@ -1953,6 +2205,13 @@
       "title": "KIRO 041 : Why KDE Plasma looks partially black on Kiro and how to get the default theme back",
       "website": true
     },
+    "ljby1pD6drQ": {
+      "cls": "caps",
+      "id": "ljby1pD6drQ",
+      "published": "2026-12-10T09:06:45Z",
+      "summary": "Kiro Ohmychadwm ISO, built with the Kiro ISO Builder and installed in Polish. This is the next video in the series where every desktop the builder can make gets installed in another language: Italian on GNOME, German on Budgie, French on Cinnamon, Spanish on MATE. Today it is my\u2026",
+      "title": "KIRO 242 : Kiro Ohmychadwm ISO in Polish with Kiro ISO Builder: history, keys and themes"
+    },
     "mAJUU98PZ7E": {
       "cls": "caps",
       "id": "mAJUU98PZ7E",
@@ -1968,6 +2227,13 @@
       "summary": "use the alias nenvironment to quickly get where you want - type it in a terminal Dark theme or light theme \u2014 your call. Kiro ships dark by default, and in this quick walkthrough I show you why, and exactly how to switch your Arch Linux desktop from the dark GTK theme to a light\u2026",
       "title": "KIRO 055 : Switch your Xfce desktop from dark to light in Kiro - go to /etc/environment - one #",
       "website": false
+    },
+    "mDgJI847DJk": {
+      "cls": "caps",
+      "id": "mDgJI847DJk",
+      "published": "2026-12-16T19:34:39Z",
+      "summary": "Kirotux Awesome has almost no software - 1.8 GB less than the Kiro ISO and during installation you can remove even more. No virtual machine this time: KiroTux awesome on a real computer with three screens. I play the user who just downloaded the ISO from Ko-fi and look around,\u2026",
+      "title": "KIROTUX 031 : KiroTux awesome on three screens: drag your displays, swap looks, place every app"
     },
     "mFAA-tUpnrQ": {
       "cls": "caps",
@@ -2052,6 +2318,13 @@
       "title": "KIRO 020 : Build a Project Website with AI - the Arcolinux-nemesis website",
       "website": false
     },
+    "pkrNpCOaAEE": {
+      "cls": "caps",
+      "id": "pkrNpCOaAEE",
+      "published": "2026-12-20T08:50:45Z",
+      "summary": "Get KiroTux Cinnamon on Ko-fi: https://ko-fi.com/s/1c4480bbdb All KiroTux editions and more in the shop: https://ko-fi.com/erikdubois/shop KiroTux Cinnamon is a ready-to-install Arch Linux ISO with the Cinnamon desktop and Cinnamon's own apps, made spectacular by its own premium\u2026",
+      "title": "KIROTUX 052 : KiroTux Cinnamon: pure Cinnamon on Arch, with 230 looks one click away"
+    },
     "qKXYBH3q174": {
       "cls": "low",
       "id": "qKXYBH3q174",
@@ -2066,6 +2339,13 @@
       "published": "2026-07-22T07:58:49Z",
       "summary": "Celestial GTK themes are now built into Arch Linux Tweak Tool. Update your system and you will find a brand new Celestial page next to Themes, listing 65 Celestial GTK themes grouped by colour family - blues, indigos, purples, greens, reds, oranges - each one installable with a\u2026",
       "title": "KIRO 162 : Celestial GTK themes in Arch Linux Tweak Tool - 65 accent colours, one click"
+    },
+    "qbnu8s-RGqo": {
+      "cls": "caps",
+      "id": "qbnu8s-RGqo",
+      "published": "2026-12-18T08:53:47Z",
+      "summary": "KiroTux Leftwm is here: the Leftwm tiling window manager, written in Rust, set up the Kiro way, with its own premium settings app on board. In this short tour I walk you through the app on a single-screen machine, from the keyboard layout to 230 looks and where your apps open.\u2026",
+      "title": "KIROTUX 038 : KiroTux Leftwm premium app tour: one-click themes and a look from any picture"
     },
     "qdQkzUlkelU": {
       "cls": "caps",
@@ -2195,13 +2475,6 @@
       "summary": "KiroTux Hyprland DMS is out, and in this video I install it from start to finish. It is the first KiroTux ISO: the Hyprland Wayland compositor with Dank Material Shell (DMS) on top, built on Kiro and Arch Linux. If you missed the launch: KiroTux is the new Wayland branch of\u2026",
       "title": "KIROTUX 002 : How to install KiroTux Hyprland DMS - Calamares install, offline, no Wi-Fi needed"
     },
-    "ufilGEpM5gY": {
-      "cls": "caps",
-      "id": "ufilGEpM5gY",
-      "published": "2026-11-11T16:50:23Z",
-      "summary": "In this video 0:00 A wallpaper that started as a photograph 0:44 Same picture, different styles: the keepers 1:18 Three new photos from Rome 2:09 One more style: Monsoon watercolour 2:35 Painting on another computer in the house 3:08 The results: keep or move to trash The\u2026",
-      "title": "KIRO 217 : Kiro Atelier: turning my Rome photos into painted wallpapers, then keeping the best"
-    },
     "uhpk6G9oPQY": {
       "cls": "caps",
       "id": "uhpk6G9oPQY",
@@ -2216,6 +2489,13 @@
       "summary": "A quick chadwm tutorial, answering a question from our GitHub discussions about the keyboard layout. chadwm is the suckless-style tiling window manager that ships in Kiro, and the default for its tag keys has just changed. Until now ohmychadwm shipped with azerty tag keys by\u2026",
       "title": "KIRO 093 : Changing Ohmychadwm from Azerty to Qwerty and back to Azerty - two ways - default=qwerty",
       "website": false
+    },
+    "uzLpxujFo5s": {
+      "cls": "caps",
+      "id": "uzLpxujFo5s",
+      "published": "2026-12-21T10:33:21Z",
+      "summary": "Become a member to watch the full build: https://www.youtube.com/@erikdubois/join This is the first 10 minutes. My Claude Code usage was almost gone, with the reset still days away. So I tried something new: Claude Code wrote a handoff document, and GitHub Copilot, running\u2026",
+      "title": "KIRO 249 : teaser - Ohmychadwm tutorial website with Copilot and Claude Sonnet, live in 80 min"
     },
     "v0uwKtB_hGo": {
       "cls": "caps",
@@ -2253,6 +2533,13 @@
       "published": "2026-09-14T06:08:12Z",
       "summary": "att --dev - go to desktop tab - see bottom see how we did it at https://youtu.be/sUCGmgisSK8 The ArchLinux Tweak Tool (ATT) has a hidden developer mode, and in this short follow-up we put it to the test: can one button really install every desktop environment and every tiling\u2026",
       "title": "KIRO 175 : ArchLinux Tweak Tool dev mode result: install every desktop and tiling window manager 2/2"
+    },
+    "wGZZhpjfEHY": {
+      "cls": "caps",
+      "id": "wGZZhpjfEHY",
+      "published": "2026-12-09T14:43:13Z",
+      "summary": "Build your own Kiro GNOME ISO with the Kiro ISO Builder, install it with the Calamares installer in Italian, and watch every Kiro app open in your own language from the very first boot. A GNOME desktop on an Arch Linux base, built for the community. Kiro offers many desktops and\u2026",
+      "title": "KIRO 237 : Kiro Gnome - Build the ISO yourself - Kiro Iso Builder - italian"
     },
     "wY2dfLEwnWA": {
       "cls": "caps",
@@ -2359,6 +2646,13 @@
       "summary": "Install it simply with pacman and do not forget to do a \"skell\" in the terminal",
       "title": "KIRO 150 : Kiro provides you 3 versions of Niri - Noctalia - Dank Material Shell and Ohmyniri"
     },
+    "z9KyYBgPc_I": {
+      "cls": "caps",
+      "id": "z9KyYBgPc_I",
+      "published": "2026-12-08T20:37:38Z",
+      "summary": "A short look at the new SDDM session list on Kiro. Every desktop and every tiling window manager you install now shows up alphabetically, each one written as \"Kiro\" plus its name, so you get one long, tidy list of everything you can run on Kiro, from Kiro Awesome at the top to\u2026",
+      "title": "KIRO 236 : Alphabetical SDDM login list: every Kiro desktop and tiling window manager"
+    },
     "zFgHvrtsdqE": {
       "cls": "low",
       "id": "zFgHvrtsdqE",
@@ -2374,6 +2668,13 @@
       "summary": "Take KIRO for a test run and see if you like it",
       "title": "Kiro news 02 : Kiro ISO - Installation and overview of the KIRO ISO",
       "website": false
+    },
+    "zYAXKLIv71I": {
+      "cls": "caps",
+      "id": "zYAXKLIv71I",
+      "published": "2026-12-18T19:44:23Z",
+      "summary": "Get KiroTux Chadwm on Ko-fi: https://ko-fi.com/s/47cf8ce2e9 Merry Christmas! Another Christmas present from us to you: KiroTux Chadwm, the fifteenth KiroTux edition and the seventh one on an X11 tiling window manager, ready to install. KiroTux Chadwm is a ready-to-install Arch\u2026",
+      "title": "KIROTUX 042 : KiroTux Chadwm: dwm with a modern bar and 230 looks, each one click away"
     },
     "zswmInt0SSs": {
       "cls": "caps",

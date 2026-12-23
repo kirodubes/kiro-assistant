@@ -4,13 +4,16 @@
 
 ### What Changed
 - The video list no longer offers 49 YouTube Shorts: they were deleted from the channel, so their links were dead.
+- 7 Kiro Atelier videos that are now private are out of the list too.
+- The video sync skips videos that are not public, so a private one can't come back as a dead link.
 
 ### Technical Details
 - Removed from `build/videos-data.json`; `knowledge/videos.md` regenerated with the render step of `build/sync-videos.py`.
   The sync only adds videos, so a deleted video has to be taken out of the JSON by hand.
+- `fetch_new()` reads each upload's privacy status; the cursor stays below the oldest skipped video, so it is added once it goes public.
 
 ### Files Modified
-- `build/videos-data.json`, `knowledge/videos.md`, `CHANGELOG.md`
+- `build/sync-videos.py`, `build/videos-data.json`, `knowledge/videos.md`, `CHANGELOG.md`
 
 ## 2026.12.03
 
