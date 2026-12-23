@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026.12.23
+
+### What Changed
+- The video list no longer offers 49 YouTube Shorts: they were deleted from the channel, so their links were dead.
+
+### Technical Details
+- Removed from `build/videos-data.json`; `knowledge/videos.md` regenerated with the render step of `build/sync-videos.py`.
+  The sync only adds videos, so a deleted video has to be taken out of the JSON by hand.
+
+### Files Modified
+- `build/videos-data.json`, `knowledge/videos.md`, `CHANGELOG.md`
+
 ## 2026.12.03
 
 ### What Changed

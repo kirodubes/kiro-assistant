@@ -135,13 +135,6 @@
       "summary": "VirtualBox screen resolution stuck at a tiny 800x600 in Ohmychadwm? Not anymore. While building the free Kiro ISO for 1 November, I turned a manual, multi-step fix into a few clicks inside Ohmychadwm Appearance. The problem When you run Ohmychadwm in VirtualBox (a VM, not real\u2026",
       "title": "KIRO 179 : Fix the VirtualBox screen resolution in Ohmychadwm - set it once, forget it"
     },
-    "1Vf3B08HK1Y": {
-      "cls": "low",
-      "id": "1Vf3B08HK1Y",
-      "published": "2026-11-01T13:00:21Z",
-      "summary": "Same KiroTux Wayfire desktop, dark and light side by side. Which one do you pick? ISO + premium settings app by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Wayfire - dark or light?"
-    },
     "1sn4y9Z-I3s": {
       "cls": "low",
       "id": "1sn4y9Z-I3s",
@@ -202,13 +195,6 @@
       "published": "2026-10-26T15:05:02Z",
       "summary": "ArchLinux Tweak Tool (ATT) keeps getting better. In this short video I show the latest changes: a new wallpaper picker with a ready-made selection you can apply in one click, a pointer to Variety for an endless stream of wallpapers, and ATT now staying a single window.\u2026",
       "title": "KIRO 188 : ArchLinux Tweak Tool update: one-click wallpapers, Variety and a single window"
-    },
-    "2aLr8EhG7Tk": {
-      "cls": "low",
-      "id": "2aLr8EhG7Tk",
-      "published": "2026-11-07T13:00:27Z",
-      "summary": "Reboot, and chadwm, XFCE and every Kiro app come up in your language. The apps read your system language and switch by themselves: Portuguese, Chinese, Japanese and more. Our 14 languages cover 70 to 80% of our users.",
-      "title": "Every Kiro app follows your system language #shorts"
     },
     "3Hf_wk2yEgw": {
       "cls": "caps",
@@ -341,20 +327,6 @@
       "summary": "Niri and Noctalia, ready from the first login. This is a walk around the KiroTux Niri Noctalia edition: Niri is the scrolling Wayland compositor, Noctalia is the Quickshell desktop shell on top of it. In 25 minutes you learn the keys you need, change the whole look with a few\u2026",
       "title": "KIROTUX  011: Niri and Noctalia tour: keybindings, themes and the premium settings app on KiroTux"
     },
-    "6EAftGdzrdk": {
-      "cls": "low",
-      "id": "6EAftGdzrdk",
-      "published": "2026-10-31T09:00:26Z",
-      "summary": "A quick look at KiroTux Niri Noctalia in dark mode. KiroTux is the Arch-based edition line of Kiro with a premium settings app, available by donation in the Ko-fi shop: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Niri Noctalia dark mode tour - an Arch-based Linux desktop"
-    },
-    "6bfT1UstSUQ": {
-      "cls": "low",
-      "id": "6bfT1UstSUQ",
-      "published": "2026-11-12T09:00:38Z",
-      "summary": "A quick look at KiroTux Hyprland Caelestia in dark mode. KiroTux is the Arch-based edition line of Kiro with a premium settings app, available by donation in the Ko-fi shop: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland Caelestia dark mode tour - an Arch-based Linux desktop"
-    },
     "6yEW_an5Jv4": {
       "cls": "caps",
       "id": "6yEW_an5Jv4",
@@ -383,13 +355,6 @@
       "published": "2026-06-28T08:48:38Z",
       "summary": "Thank you for being a member. This is the full, unhurried build, and it exists because of you. Today we build the Fish Tweak Tool (FTT) out in the open, no script and no cuts, just the real work of turning rough ideas into a working graphical tool for the Fish shell. FTT is the\u2026",
       "title": "KIRO 141 : MEMBER - Fish Tweak Tool: a GUI for Fish prompts, git abbreviations and Starship"
-    },
-    "8iuTGjEMmH4": {
-      "cls": "low",
-      "id": "8iuTGjEMmH4",
-      "published": "2026-10-31T13:00:09Z",
-      "summary": "Same KiroTux Niri Noctalia desktop, dark and light side by side. Which one do you pick? ISO + premium settings app by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Niri Noctalia - dark or light?"
     },
     "8wZdRvPMFXQ": {
       "cls": "caps",
@@ -473,13 +438,6 @@
       "title": "Kiro 027 : Kiro 25.12.01 ISO - what is new",
       "website": false
     },
-    "A_kPnKn7v5U": {
-      "cls": "low",
-      "id": "A_kPnKn7v5U",
-      "published": "2026-10-25T13:00:36Z",
-      "summary": "Same KiroTux Hyprland DMS desktop, dark and light side by side. Which one do you pick? ISO + premium settings app by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland DMS - dark or light?"
-    },
     "AfajqlpXv5I": {
       "cls": "caps",
       "id": "AfajqlpXv5I",
@@ -495,13 +453,6 @@
       "summary": "A whatif - can we automatically rebuild Calamares when it crashes You will need internet to do so If you want to build it manually you need to copy/paste the pkgbuild folder from Calamares to your own home directory of the liveuser to have write permissions Forgot to tell that\u2026",
       "title": "Kiro 019 : Calamares will be built automatically when it crashes",
       "website": false
-    },
-    "AnWbkuHG1R0": {
-      "cls": "low",
-      "id": "AnWbkuHG1R0",
-      "published": "2026-12-03T09:00:11Z",
-      "summary": "Every look of KiroTux Niri Noctalia in a few seconds. Arch-based ISO + premium settings app, by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Niri Noctalia v26.11.28 in seconds"
     },
     "AvfbE1Ga5J8": {
       "cls": "caps",
@@ -572,13 +523,6 @@
       "summary": "KiroTux Drive is a new app that mounts a shared Google Drive folder straight into your home folder. It is made for everyone who donated for a KiroTux ISO. The shared folder you get with your donation holds the latest ISOs (we keep about three to five versions) and the newest\u2026",
       "title": "KIROTUX 012 : KiroTux Drive: your KiroTux ISOs and premium apps, right in your home folder"
     },
-    "Ci0pahExwHU": {
-      "cls": "low",
-      "id": "Ci0pahExwHU",
-      "published": "2026-10-31T15:00:38Z",
-      "summary": "What you get with KiroTux Niri Noctalia: the Arch-based ISO, the Calamares installer and the KiroTux premium settings app. Available by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Niri Noctalia highlights - installer, premium app and more"
-    },
     "Ciqao_oWvM0": {
       "cls": "caps",
       "id": "Ciqao_oWvM0",
@@ -632,13 +576,6 @@
       "summary": "Build your own Kiro Linux ISO and customize it your way. In this tutorial we open up the Kiro ISO live and reorganize its packages file so that anyone building the ISO knows exactly what is safe to change and what must stay put. This is the open-box idea behind Kiro: nothing is\u2026",
       "title": "KIRO 064 : Build your own personal Kiro ISO: organizing the ISO packages file - AI tutorial",
       "website": false
-    },
-    "E_VR5mJFnF8": {
-      "cls": "low",
-      "id": "E_VR5mJFnF8",
-      "published": "2026-10-26T09:00:08Z",
-      "summary": "A quick look at KiroTux Hyprland Noctalia in dark mode. KiroTux is the Arch-based edition line of Kiro with a premium settings app, available by donation in the Ko-fi shop: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland Noctalia dark mode tour - an Arch-based Linux desktop"
     },
     "EeNbcCwmdgY": {
       "cls": "caps",
@@ -714,13 +651,6 @@
       "summary": "Ohmychadwm is my home desktop, the one I use every day, so it gets the same one-click themes you saw in the KiroTux premium apps for Niri, Hyprland and Wayfire. Open Ohmychadwm Tweak Tool with Ctrl+Alt+H, pick a look, type your password once, and your whole desktop changes in\u2026",
       "title": "KIRO 228 : Ohmychadwm Tweak Tool themes: one click sets wallpaper, borders, icons, cursor and login"
     },
-    "Fs-8D0x_RDE": {
-      "cls": "low",
-      "id": "Fs-8D0x_RDE",
-      "published": "2026-11-01T17:00:02Z",
-      "summary": "Every look of KiroTux Wayfire in a few seconds. Arch-based ISO + premium settings app, by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Wayfire in seconds"
-    },
     "G1-YtF359Nw": {
       "cls": "caps",
       "id": "G1-YtF359Nw",
@@ -788,13 +718,6 @@
       "summary": "A new ArchLinux Tweak Tool (ATT) update is out, and it brings a whole batch of fresh icon themes. Update your system and you will find them waiting for you. The idea behind this release is simple but powerful: an icon theme is not only about your folders. You can mix the\u2026",
       "title": "KIRO 123 : New icon themes in ArchLinux Tweak Tool: mix app and folder icons your way"
     },
-    "IGqv_sOT2lA": {
-      "cls": "low",
-      "id": "IGqv_sOT2lA",
-      "published": "2026-11-12T13:00:30Z",
-      "summary": "Same KiroTux Hyprland Caelestia desktop, dark and light side by side. Which one do you pick? ISO + premium settings app by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland Caelestia - dark or light?"
-    },
     "Igz7gAPWQNA": {
       "cls": "caps",
       "id": "Igz7gAPWQNA",
@@ -841,13 +764,6 @@
       "title": "KIRO 033 : XFCE Settings Manager tour \u2014 lock screen, logout, firewall, disk tools and more",
       "website": true
     },
-    "Jw-vBkX05vg": {
-      "cls": "low",
-      "id": "Jw-vBkX05vg",
-      "published": "2026-10-31T11:00:19Z",
-      "summary": "KiroTux Niri Noctalia in light mode. The ISO and its premium settings app are available by donation in the Ko-fi shop: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Niri Noctalia light mode tour - an Arch-based Linux desktop"
-    },
     "JxBG03orTOk": {
       "cls": "caps",
       "id": "JxBG03orTOk",
@@ -887,13 +803,6 @@
       "title": "KIRO 024 : Automatic Driver Detection on Kiro with CHWD",
       "website": true
     },
-    "KpkH7pBbczE": {
-      "cls": "low",
-      "id": "KpkH7pBbczE",
-      "published": "2026-12-03T09:00:08Z",
-      "summary": "New in KiroTux Niri Noctalia v26.11.28: 13 built-in themes, a Welcome tour and more in the KiroTux premium settings app. Available by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Niri Noctalia v26.11.28 - new themes and premium app"
-    },
     "KqGPXcpxK5Q": {
       "cls": "caps",
       "id": "KqGPXcpxK5Q",
@@ -917,26 +826,12 @@
       "summary": "The December 2026 Kiro ISO is out, with XFCE and Ohmychadwm on one ISO. The seven KiroTux editions (four Hyprland, two Niri and Wayfire) were released at the same time. In this video I install it from scratch in a VM and go through every change in the release notes. Kiro speaks\u2026",
       "title": "KIRO 230 : Kiro ISO v26.12.01 : 14 languages, AUR safety check, own NVIDIA picker and new icons"
     },
-    "L2VbVuRZdM4": {
-      "cls": "low",
-      "id": "L2VbVuRZdM4",
-      "published": "2026-10-28T17:00:24Z",
-      "summary": "Every look of KiroTux Niri DMS in a few seconds. Arch-based ISO + premium settings app, by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Niri DMS in seconds"
-    },
     "L4SBlyYGA3E": {
       "cls": "caps",
       "id": "L4SBlyYGA3E",
       "published": "2026-10-23T17:20:59Z",
       "summary": "",
       "title": "KIROTUX 014 : KiroTux Wayfire - real metal - ricing - wobbly windows, 3D cube, premium settings app"
-    },
-    "LEoVHzYs9us": {
-      "cls": "low",
-      "id": "LEoVHzYs9us",
-      "published": "2026-11-29T09:00:06Z",
-      "summary": "The KiroTux Niri Noctalia premium app comes with wallpapers you won't find anywhere else: every one of them was painted with Kiro Atelier. Kiro Atelier turns your own photos, holiday pictures included, into paintings. One photo, many styles, from Monsoon watercolour to\u2026",
-      "title": "Wallpapers nobody else has, painted with Kiro Atelier #Shorts"
     },
     "LGQI1kDiqvc": {
       "cls": "caps",
@@ -1188,13 +1083,6 @@
       "summary": "A new GTK4 theme switcher for Ohmychadwm: change your GTK theme, icon theme, cursor and font from one small app instead of editing config files by hand. Meet Ohmychadwm Appearance - oma for short - launched with Ctrl+Alt+X. After months of the same look, I wanted a simple way to\u2026",
       "title": "KIRO 177 : New Ohmychadwm Appearance app - switch GTK theme, icons, cursor and font in one click"
     },
-    "R8QpcLLFUAo": {
-      "cls": "low",
-      "id": "R8QpcLLFUAo",
-      "published": "2026-10-26T13:00:38Z",
-      "summary": "Same KiroTux Hyprland Noctalia desktop, dark and light side by side. Which one do you pick? ISO + premium settings app by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland Noctalia - dark or light?"
-    },
     "RG7U8E2EEMU": {
       "cls": "low",
       "id": "RG7U8E2EEMU",
@@ -1225,13 +1113,6 @@
       "published": "2026-07-02T10:53:48Z",
       "summary": "What you see here can be installed with kiro-niri This is the second of two Niri videos. The first covered Erik's own build, Oh My Niri \u2014 his personal take on tiling with Niri, the default look and feel. This one covers the other option installed alongside it: Noctalia, a shell\u2026",
       "title": "KIRO 148 : Noctalia on Niri: A Complete Desktop Shell"
-    },
-    "S7KiuEngXeQ": {
-      "cls": "low",
-      "id": "S7KiuEngXeQ",
-      "published": "2026-11-29T09:00:06Z",
-      "summary": "Your wallpaper is the thing you look at all day, so we made our own. Kiro Atelier takes a photo and repaints it in many styles: the same mountain lake or city street comes back as a whole new painting. Every wallpaper on the KiroTux ISO comes from Kiro Atelier, and they are\u2026",
-      "title": "One photo, many paintings: the free Kiro Atelier wallpapers on KiroTux #Shorts"
     },
     "SM68-fNA7KQ": {
       "cls": "caps",
@@ -1329,13 +1210,6 @@
       "title": "KIRO 034 : Switch the CPU scheduler from a GUI \u2014 a new ATT dev feature to test on Kiro",
       "website": false
     },
-    "UVKBHDuOeXU": {
-      "cls": "low",
-      "id": "UVKBHDuOeXU",
-      "published": "2026-10-25T11:00:26Z",
-      "summary": "KiroTux Hyprland DMS in light mode. The ISO and its premium settings app are available by donation in the Ko-fi shop: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland DMS light mode tour - an Arch-based Linux desktop"
-    },
     "UZCU7bBrdIE": {
       "cls": "caps",
       "id": "UZCU7bBrdIE",
@@ -1380,13 +1254,6 @@
       "summary": "After a year away, I'm back \u2014 and on June 1, Kiro becomes a community Arch-based distribution again. This is reveal 1 of 7 in the countdown to the June 1 launch. For the past year, Kiro was just my personal system and ISO \u2014 the exact machine I run every day, built for an\u2026",
       "title": "KIRO 003 : Kiro is a community Arch distro again",
       "website": true
-    },
-    "V5ktXo7ARN0": {
-      "cls": "low",
-      "id": "V5ktXo7ARN0",
-      "published": "2026-11-13T11:00:35Z",
-      "summary": "Ten city wallpapers, painted by Kiro Atelier: skylines at night, rainy streets and a town on a cliff. Kiro Atelier is a Linux app that turns any wallpaper into a painting. Get Kiro Atelier: https://ko-fi.com/s/6ff5175237",
-      "title": "Cities turned into paintings with Kiro Atelier #Shorts"
     },
     "V9fpz3RXqJU": {
       "cls": "caps",
@@ -1441,13 +1308,6 @@
       "title": "Kiro 014 : Installing Kiro with BTRFS partitions - change calamares on the fly - install packages",
       "website": false
     },
-    "VqgSbw0luRA": {
-      "cls": "low",
-      "id": "VqgSbw0luRA",
-      "published": "2026-11-01T09:00:37Z",
-      "summary": "A quick look at KiroTux Wayfire in dark mode. KiroTux is the Arch-based edition line of Kiro with a premium settings app, available by donation in the Ko-fi shop: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Wayfire dark mode tour - an Arch-based Linux desktop"
-    },
     "VxHGk_v9OMQ": {
       "cls": "caps",
       "id": "VxHGk_v9OMQ",
@@ -1469,13 +1329,6 @@
       "summary": "Check if you installed kiro-bootloader-grub In this video I show how I use Claude AI as a real assistant to design and build a feature for the Kiro ISO: making GRUB stay reliable after system updates. GRUB already works on Kiro. Calamares installs systemd-boot by default, but on\u2026",
       "title": "KIRO 073 : Installing Kiro on older computers with Grub is already possible - but ... - Claude AI",
       "website": false
-    },
-    "WwCc-CCIi1A": {
-      "cls": "low",
-      "id": "WwCc-CCIi1A",
-      "published": "2026-10-28T09:00:21Z",
-      "summary": "A quick look at KiroTux Niri DMS in dark mode. KiroTux is the Arch-based edition line of Kiro with a premium settings app, available by donation in the Ko-fi shop: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Niri DMS dark mode tour - an Arch-based Linux desktop"
     },
     "X75-NhBAZzo": {
       "cls": "caps",
@@ -1590,13 +1443,6 @@
       "summary": "Burning an ISO to a USB stick can feel daunting the first time, but it does not have to be. In this short tutorial we make a bootable USB stick with USB Image Writer, a small graphical tool from the Linux Mint team that has worked without fault for over ten years. On Kiro this\u2026",
       "title": "KIRO 102 : Burn an ISO to a bootable USB stick with Mintstick USB Image Writer"
     },
-    "ZIkFF95rtPc": {
-      "cls": "low",
-      "id": "ZIkFF95rtPc",
-      "published": "2026-11-13T09:00:12Z",
-      "summary": "Kiro Atelier turns your wallpapers into paintings. Impasto, Edo landscape, palette knife, charcoal sketch, floating world, linocut and more, or a style you describe yourself. Drop your images on the window, Kiro Atelier paints them one by one and sets the result as wallpaper on\u2026",
-      "title": "Kiro Atelier: one wallpaper app, ten painting styles #Shorts"
-    },
     "ZYQwwUAcOKo": {
       "cls": "caps",
       "id": "ZYQwwUAcOKo",
@@ -1604,13 +1450,6 @@
       "summary": "Kiro ships a whole set of command-line tools, and every one of them starts with kiro-. This is a full tour of that toolkit \u2014 what each command does, why it exists, and which ones are for you as a user versus the ones that are really for me as the developer. The prefix is the\u2026",
       "title": "KIRO 032 : The Kiro toolchain \u2014 every kiro- command on the Arch-based ISO explained",
       "website": true
-    },
-    "Z_IRMAeWzDo": {
-      "cls": "low",
-      "id": "Z_IRMAeWzDo",
-      "published": "2026-10-28T15:00:39Z",
-      "summary": "What you get with KiroTux Niri DMS: the Arch-based ISO, the Calamares installer and the KiroTux premium settings app. Available by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Niri DMS highlights - installer, premium app and more"
     },
     "ZgrRU-9ZF9o": {
       "cls": "caps",
@@ -1658,13 +1497,6 @@
       "title": "KIRO 069 : Build your own Kiro ISO on Arch Linux -BYOI",
       "website": false
     },
-    "_CiH3GKdjpI": {
-      "cls": "low",
-      "id": "_CiH3GKdjpI",
-      "published": "2026-11-28T09:00:14Z",
-      "summary": "Start from a built-in theme, then make it yours: another wallpaper, a color you like better, Vimix icons, a new cursor, the bar where you want it. Happy with it? Save current look, give it your own name, and it sits next to the built-in themes, ready to come back to whenever you\u2026",
-      "title": "Save your own desktop theme in the KiroTux Niri DMS app #Shorts"
-    },
     "_bt_TBrzaRM": {
       "cls": "caps",
       "id": "_bt_TBrzaRM",
@@ -1686,13 +1518,6 @@
       "summary": "# KIRO April 2026 Work Summary **KIRO** is Erik's personal Arch Linux ISO built exactly to his needs: Arch base + systemd-boot + Calamares + EXT4 + Xfce + chadwm. ## archlinux-tweak-tool-gtk4 (majority of time) - **Performance**: Lazy loading architecture \u2014 startup reduced from\u2026",
       "title": "Kiro 040 : Kiro ISO v26.05.01 release - April was a productive month - ohmychadwm",
       "website": false
-    },
-    "a3qho8wpu2U": {
-      "cls": "low",
-      "id": "a3qho8wpu2U",
-      "published": "2026-11-25T11:00:06Z",
-      "summary": "Click a wallpaper in the KiroTux Hyprland premium app and it fades in. Every one of them was painted with Kiro Atelier, so you won't find them anywhere else. Unique art for a unique desktop. KiroTux and the premium apps: https://ko-fi.com/erikdubois/shop",
-      "title": "Wallpapers nobody else has, painted with Kiro Atelier #Shorts"
     },
     "a847_YrvH7U": {
       "cls": "low",
@@ -1754,13 +1579,6 @@
       "published": "2026-06-14T05:09:18Z",
       "summary": "There is a new Kiro ISO, dated the 14th of June, and it carries the biggest change we have made under the hood in a long time: Kiro now signs its packages. Why the change? After the recent security note from upstream about malicious packages slipping into repositories, we\u2026",
       "title": "KIRO 101 : Signed packages on Kiro: new ISO, keyring and pacman.conf explained"
-    },
-    "ba9QpEnzQes": {
-      "cls": "low",
-      "id": "ba9QpEnzQes",
-      "published": "2026-11-07T09:00:10Z",
-      "summary": "Install Kiro, pick your language, and the whole system follows: Italian, German, Chinese, Japanese and more. 14 languages cover 70 to 80% of our users. The Arch Linux Tweak Tool and every Kiro app speak them too. Kiro is a free Arch-based Linux distro, and you can change the\u2026",
-      "title": "Kiro now speaks 14 languages #shorts"
     },
     "bbpf9uAwoZk": {
       "cls": "caps",
@@ -1844,13 +1662,6 @@
       "title": "KIRO 047 : How I Use Claude Code as My Coding Assistant \u2014 Plan Mode, Auto Mode, Prompt Tips",
       "website": false
     },
-    "ddHqu-1acxY": {
-      "cls": "low",
-      "id": "ddHqu-1acxY",
-      "published": "2026-11-01T11:00:17Z",
-      "summary": "KiroTux Wayfire in light mode. The ISO and its premium settings app are available by donation in the Ko-fi shop: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Wayfire light mode tour - an Arch-based Linux desktop"
-    },
     "dq_hsoQaAWw": {
       "cls": "low",
       "id": "dq_hsoQaAWw",
@@ -1858,13 +1669,6 @@
       "summary": "info ==========Sharing knowledge on Youtube/Github========== Kiro : https://sourceforge.net/projects/kiro/files/ Github : https://github.com/kirodubes Youtube : https://www.youtube.com/erikdubois Github : https://github.com/erikdubois Arcana :\u2026",
       "title": "Kiro 036 : Ricing Liya - cursors, themes, wallpaper, icons, ...",
       "website": false
-    },
-    "drmw_clEISo": {
-      "cls": "low",
-      "id": "drmw_clEISo",
-      "published": "2026-10-25T15:00:02Z",
-      "summary": "What you get with KiroTux Hyprland DMS: the Arch-based ISO, the Calamares installer and the KiroTux premium settings app. Available by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland DMS highlights - installer, premium app and more"
     },
     "e4O6EWsaQd4": {
       "cls": "caps",
@@ -1916,13 +1720,6 @@
       "summary": "Wayland is not out of your reach. It is right at your doorstep on Kiro, and in this tutorial we get a full Wayland desktop shell running with Noctalia, installed straight from the CachyOS repository. No black boxes, no magic. Every step is shown so you understand exactly what is\u2026",
       "title": "KIRO 089 : Install Niri Noctalia on Kiro with the CachyOS repo - an abundance of settings and themes",
       "website": false
-    },
-    "fFlZhYWSGOk": {
-      "cls": "low",
-      "id": "fFlZhYWSGOk",
-      "published": "2026-10-28T11:00:16Z",
-      "summary": "KiroTux Niri DMS in light mode. The ISO and its premium settings app are available by donation in the Ko-fi shop: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Niri DMS light mode tour - an Arch-based Linux desktop"
     },
     "fMlHQ35tsCA": {
       "cls": "low",
@@ -2005,13 +1802,6 @@
       "summary": "Kiro ISO Builder is the graphical tool that lets you build your own custom Kiro ISO \u2014 pick your kernel, pick your desktop or window manager, tick the packages you actually want, and press build. In this video we walk through a fresh update to the builder and then go through the\u2026",
       "title": "KIRO 163 : Kiro Iso Builder or KIB - improvement update for Plasma"
     },
-    "hvvyIzkGW-k": {
-      "cls": "low",
-      "id": "hvvyIzkGW-k",
-      "published": "2026-11-12T17:00:38Z",
-      "summary": "Every look of KiroTux Hyprland Caelestia in a few seconds. Arch-based ISO + premium settings app, by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland Caelestia in seconds"
-    },
     "iYrcVundplo": {
       "cls": "caps",
       "id": "iYrcVundplo",
@@ -2027,26 +1817,12 @@
       "title": "KIRO 046 : How to Install Arch Linux with archinstall \u2014 Fast Beginner Guide 2026",
       "website": false
     },
-    "ilR83H5YmbI": {
-      "cls": "low",
-      "id": "ilR83H5YmbI",
-      "published": "2026-10-31T17:00:15Z",
-      "summary": "Every look of KiroTux Niri Noctalia in a few seconds. Arch-based ISO + premium settings app, by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Niri Noctalia in seconds"
-    },
     "ivh9B85zfsA": {
       "cls": "caps",
       "id": "ivh9B85zfsA",
       "published": "2026-12-03T10:34:10Z",
       "summary": "Ohmychadwm now installs cleanly on pure Arch Linux. A few months ago someone on YouTube told me they had done a fresh Arch install, added Ohmychadwm and ran into problems. That went on my to-do list, and today it is fixed. Claude Code did most of the testing for me. On the Kiro\u2026",
       "title": "KIRO 234 : Ohmychadwm on a fresh Archinstall: Claude Code built the VM, one button adds the rest"
-    },
-    "j8cIYWBedFE": {
-      "cls": "low",
-      "id": "j8cIYWBedFE",
-      "published": "2026-10-26T11:00:27Z",
-      "summary": "KiroTux Hyprland Noctalia in light mode. The ISO and its premium settings app are available by donation in the Ko-fi shop: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland Noctalia light mode tour - an Arch-based Linux desktop"
     },
     "jOEGrKvm2P0": {
       "cls": "caps",
@@ -2069,13 +1845,6 @@
       "published": "2026-08-17T10:21:49Z",
       "summary": "My build on my HQ computer (5 years old) of the same default ISO took 9 minutes exactly. https://linux-hardware.org/?probe=23ba850908 The build on the Geekom IT15 took 6 minutes and 33 seconds when OBS records - this video. https://www.geekom.de/geekom-it15-mini-pc/\u2026",
       "title": "KIRO 166 : Geekom IT15 mini PC - performance test - KIB - 4m45s or with obs 6m33s"
-    },
-    "jYBGl8-jDwo": {
-      "cls": "low",
-      "id": "jYBGl8-jDwo",
-      "published": "2026-11-28T13:00:17Z",
-      "summary": "The wallpapers that come with KiroTux are beautiful, but at some point you've seen them all. That's where Variety comes in. Press Alt+N for the next one, or click Next in the premium app's Wallpaper page: it's the same thing. Fresh pictures you've never seen, and a slideshow if\u2026",
-      "title": "Never see the same wallpaper twice: Variety and Alt+N on KiroTux #Shorts"
     },
     "j_hpE0EfHm4": {
       "cls": "low",
@@ -2129,13 +1898,6 @@
       "published": "2026-06-29T05:42:56Z",
       "summary": "Become a member to watch the full build: https://www.youtube.com/@ErikDubois/join This is the first 10 minutes. Building a tool in the open means showing the messy middle, not just the polished result. In this session I work on the Fish Tweak Tool \u2014 the fish-shell sibling of\u2026",
       "title": "KIRO 142 : teaser - Building a Fish shell theme switcher with Tinty and base16 on Kiro"
-    },
-    "kdB4lMNF7nM": {
-      "cls": "low",
-      "id": "kdB4lMNF7nM",
-      "published": "2026-10-28T13:00:11Z",
-      "summary": "Same KiroTux Niri DMS desktop, dark and light side by side. Which one do you pick? ISO + premium settings app by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Niri DMS - dark or light?"
     },
     "kzLR3rSpoPY": {
       "cls": "caps",
@@ -2191,13 +1953,6 @@
       "title": "KIRO 041 : Why KDE Plasma looks partially black on Kiro and how to get the default theme back",
       "website": true
     },
-    "lfFZ5b6wVvQ": {
-      "cls": "low",
-      "id": "lfFZ5b6wVvQ",
-      "published": "2026-11-13T13:00:18Z",
-      "summary": "Mountains, lakes and sunsets, every one painted by Kiro Atelier from a plain wallpaper. Kiro Atelier is a Linux app that turns any wallpaper into a painting. Get Kiro Atelier: https://ko-fi.com/s/6ff5175237",
-      "title": "Mountains and lakes as paintings - Kiro Atelier #Shorts"
-    },
     "mAJUU98PZ7E": {
       "cls": "caps",
       "id": "mAJUU98PZ7E",
@@ -2237,26 +1992,12 @@
       "title": "KIRO 039 : New keybinding app to show what keys to press in Twms",
       "website": false
     },
-    "msAudxDypjI": {
-      "cls": "low",
-      "id": "msAudxDypjI",
-      "published": "2026-10-25T09:00:17Z",
-      "summary": "A quick look at KiroTux Hyprland DMS in dark mode. KiroTux is the Arch-based edition line of Kiro with a premium settings app, available by donation in the Ko-fi shop: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland DMS dark mode tour - an Arch-based Linux desktop"
-    },
     "mw5pNHPbbVw": {
       "cls": "caps",
       "id": "mw5pNHPbbVw",
       "published": "2026-10-30T07:14:49Z",
       "summary": "BTRFS AND SNAPSHOTS IN THE NEXT VIDEO - https://youtu.be/v0uwKtB_hGo The Kiro ISO for November 2026 has landed: a free, Arch-based Linux distro with XFCE and Ohmychadwm, a simple Calamares installer that needs no internet, and a month of new tools, fixes and cleanups. In this\u2026",
       "title": "KIRO 191 : Kiro ISO v26.11.01 - install walkthrough, what's new and what to do after installing"
-    },
-    "n2aX2OB8V_c": {
-      "cls": "low",
-      "id": "n2aX2OB8V_c",
-      "published": "2026-10-26T15:00:11Z",
-      "summary": "What you get with KiroTux Hyprland Noctalia: the Arch-based ISO, the Calamares installer and the KiroTux premium settings app. Available by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland Noctalia highlights - installer, premium app and more"
     },
     "nGLEMvR9KUY": {
       "cls": "low",
@@ -2303,20 +2044,6 @@
       "title": "Kiro 002 : How to build the KIRO ISO",
       "website": false
     },
-    "oXJv3XC7kYs": {
-      "cls": "low",
-      "id": "oXJv3XC7kYs",
-      "published": "2026-12-02T11:00:21Z",
-      "summary": "Every look of KiroTux Hyprland Noctalia in a few seconds. Arch-based ISO + premium settings app, by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland Noctalia v26.11.28 in seconds"
-    },
-    "opP-lwoXQX4": {
-      "cls": "low",
-      "id": "opP-lwoXQX4",
-      "published": "2026-10-25T17:00:20Z",
-      "summary": "Every look of KiroTux Hyprland DMS in a few seconds. Arch-based ISO + premium settings app, by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland DMS in seconds"
-    },
     "pFyN5o9DhHs": {
       "cls": "caps",
       "id": "pFyN5o9DhHs",
@@ -2325,13 +2052,6 @@
       "title": "KIRO 020 : Build a Project Website with AI - the Arcolinux-nemesis website",
       "website": false
     },
-    "p_4Anc0JW90": {
-      "cls": "low",
-      "id": "p_4Anc0JW90",
-      "published": "2026-11-13T17:00:04Z",
-      "summary": "Waves, rocks, a lighthouse and sunsets over the sea, painted by Kiro Atelier. Kiro Atelier is a Linux app that turns any wallpaper into a painting. Get Kiro Atelier: https://ko-fi.com/s/6ff5175237",
-      "title": "Ocean and sunset paintings from your wallpapers - Kiro Atelier #Shorts"
-    },
     "qKXYBH3q174": {
       "cls": "low",
       "id": "qKXYBH3q174",
@@ -2339,13 +2059,6 @@
       "summary": "# KIRO April 2026 Work Summary **KIRO** is Erik's personal Arch Linux ISO built exactly to his needs: Arch base + systemd-boot + Calamares + EXT4 + Xfce + chadwm. ## archlinux-tweak-tool-gtk4 (majority of time) - **Performance**: Lazy loading architecture \u2014 startup reduced from\u2026",
       "title": "Kiro 042 : Kiro ISO v26.05.01 - what is new  - 6/8 - archlinux-logout-gtk4",
       "website": false
-    },
-    "qRjl6G3EC48": {
-      "cls": "low",
-      "id": "qRjl6G3EC48",
-      "published": "2026-11-12T15:00:06Z",
-      "summary": "What you get with KiroTux Hyprland Caelestia: the Arch-based ISO, the Calamares installer and the KiroTux premium settings app. Available by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland Caelestia highlights - installer, premium app and more"
     },
     "qSwnd_L3mww": {
       "cls": "caps",
@@ -2391,13 +2104,6 @@
       "summary": "Become a member to watch the full build: https://www.youtube.com/@erikdubois/join This is the first 10 minutes. Today we build the Fish Tweak Tool (FTT) out in the open, no script and no cuts, just the real work of turning rough ideas into a working graphical tool for the Fish\u2026",
       "title": "KIRO 140 : teaser - Fish Tweak Tool: a GUI for Fish prompts, git abbreviations and Starship - 3 hour"
     },
-    "sLiZoznnRjA": {
-      "cls": "low",
-      "id": "sLiZoznnRjA",
-      "published": "2026-11-29T09:00:12Z",
-      "summary": "The premium app shows the Kiro Atelier paintings that ship with KiroTux, made by me, so nobody else has them. Want something new? Press Alt+N and Variety pulls a fresh wallpaper from Wallhaven. A slideshow can change it for you every few minutes. KiroTux and the premium apps:\u2026",
-      "title": "A fresh wallpaper with one key: Variety on KiroTux #Shorts"
-    },
     "sNNKeY1uvHM": {
       "cls": "caps",
       "id": "sNNKeY1uvHM",
@@ -2436,13 +2142,6 @@
       "summary": "Enjoy the holiday - next ISO v26.09.01 Welcome to the first monthly Kiro ISO release, the first-of-July edition. This is a full tour of what you get when you download Kiro, install it, and start making it your own. Everything here is what you see is what you get: no black boxes,\u2026",
       "title": "KIRO 145 : Kiro v26.07.01 Installation video - what is new - install in a few clicks then tweak"
     },
-    "snamdg0LHBA": {
-      "cls": "low",
-      "id": "snamdg0LHBA",
-      "published": "2026-11-13T15:00:37Z",
-      "summary": "Planets, moons, a nebula and a spaceship, painted by Kiro Atelier. Kiro Atelier is a Linux app that turns any wallpaper into a painting. Get Kiro Atelier: https://ko-fi.com/s/6ff5175237",
-      "title": "Space wallpapers, painted by Kiro Atelier #Shorts"
-    },
     "snnbYBMOwFI": {
       "cls": "caps",
       "id": "snnbYBMOwFI",
@@ -2473,13 +2172,6 @@
       "published": "2026-06-20T19:38:55Z",
       "summary": "A custom GRUB theme turns the plain black boot menu into a branded boot screen with the Kiro logo and per-OS icons. In this tutorial we add that theme when you pick GRUB as your bootloader at install time, then open it up so you understand exactly how GRUB knows to use it \u2014 no\u2026",
       "title": "KIRO 116 : Custom GRUB theme on Kiro: a branded boot menu with logo and OS icons"
-    },
-    "tmJWd7kbFaM": {
-      "cls": "low",
-      "id": "tmJWd7kbFaM",
-      "published": "2026-11-16T13:00:12Z",
-      "summary": "Not sure your card is good enough? KA Check has a list built in. Green: it meets the requirements. Orange: it should work, but it's likely slow and hasn't been tested. Red: it won't work, so don't buy it for this. Check first, then decide. Get Kiro Atelier:\u2026",
-      "title": "Which graphics cards work with Kiro Atelier #Shorts"
     },
     "u0WSuAz-AuI": {
       "cls": "caps",
@@ -2525,13 +2217,6 @@
       "title": "KIRO 093 : Changing Ohmychadwm from Azerty to Qwerty and back to Azerty - two ways - default=qwerty",
       "website": false
     },
-    "uzvaO4aNWaQ": {
-      "cls": "low",
-      "id": "uzvaO4aNWaQ",
-      "published": "2026-11-12T11:00:39Z",
-      "summary": "KiroTux Hyprland Caelestia in light mode. The ISO and its premium settings app are available by donation in the Ko-fi shop: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland Caelestia light mode tour - an Arch-based Linux desktop"
-    },
     "v0uwKtB_hGo": {
       "cls": "caps",
       "id": "v0uwKtB_hGo",
@@ -2545,13 +2230,6 @@
       "published": "2026-07-18T06:36:41Z",
       "summary": "Dusk is a tiling window manager that forks dwm and has been around for several years. This is our own take on it, swapping the usual brownish, bordeaux colors for a clean blue accent. I walk through updating the package so the new keybindings come through, then log out and back\u2026",
       "title": "KIRO 158 : Dusk tiling window manager: a DWM fork with a blue accent on Kiro for X11"
-    },
-    "vfyghCaLUuo": {
-      "cls": "low",
-      "id": "vfyghCaLUuo",
-      "published": "2026-11-01T15:00:31Z",
-      "summary": "What you get with KiroTux Wayfire: the Arch-based ISO, the Calamares installer and the KiroTux premium settings app. Available by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Wayfire highlights - installer, premium app and more"
     },
     "vy9EIlywCps": {
       "cls": "caps",
@@ -2636,20 +2314,6 @@
       "summary": "ArchLinux Betterlockscreen is the little app that sets the image on your lock screen, and it just got a handy upgrade: a drop-down to choose where your images come from. Pick a folder, scroll through your wallpapers, click Apply image, done. This is the third video in our series\u2026",
       "title": "KIRO 190 : ArchLinux Betterlockscreen: pick your lock screen image from any wallpaper folder"
     },
-    "xZOKcQddJmI": {
-      "cls": "low",
-      "id": "xZOKcQddJmI",
-      "published": "2026-10-26T17:00:10Z",
-      "summary": "Every look of KiroTux Hyprland Noctalia in a few seconds. Arch-based ISO + premium settings app, by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland Noctalia in seconds"
-    },
-    "xq80asfKIOk": {
-      "cls": "low",
-      "id": "xq80asfKIOk",
-      "published": "2026-11-28T09:00:08Z",
-      "summary": "On a tiling desktop it's a bar and a wallpaper, and you look at it all day long. So the KiroTux Hyprland premium app starts with the wallpaper. The first time you open it, a welcome tour sets the basics for you: wallpaper, Wi-Fi, look. Every painting you see was made with Kiro\u2026",
-      "title": "Your wallpaper is your whole desktop on KiroTux Hyprland #Shorts"
-    },
     "y0PH36QVqkE": {
       "cls": "caps",
       "id": "y0PH36QVqkE",
@@ -2710,13 +2374,6 @@
       "summary": "Take KIRO for a test run and see if you like it",
       "title": "Kiro news 02 : Kiro ISO - Installation and overview of the KIRO ISO",
       "website": false
-    },
-    "zjm1CjdV3B4": {
-      "cls": "low",
-      "id": "zjm1CjdV3B4",
-      "published": "2026-12-02T09:00:30Z",
-      "summary": "New in KiroTux Hyprland Noctalia v26.11.28: 13 built-in themes, a Welcome tour and more in the KiroTux premium settings app. Available by donation: ko-fi.com/erikdubois/shop",
-      "title": "KiroTux Hyprland Noctalia v26.11.28 - new themes and premium app"
     },
     "zswmInt0SSs": {
       "cls": "caps",
