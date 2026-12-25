@@ -5,16 +5,16 @@ Kiro boots an **X11** session by default (XFCE or ohmychadwm). Wayland is
 
 1. **Add a Wayland session to a Kiro install** through ArchLinux Tweak Tool
    (below). No reinstall; X11 stays.
-2. **Install a KiroTux ISO**: one complete Wayland desktop per ISO, with its own
+2. **Install a KiroTux ISO**: one complete desktop per ISO, with its own
    installer and premium settings app. See [kirotux.md](./kirotux.md).
 
 ## ATT → Desktop - Wayland
 
 13 Kiro Wayland configs, each a `kiro-*` package from nemesis_repo:
 
-- **Hyprland** — plain, and with the **Noctalia** or **Dank Material Shell**
-  (DMS) shells
-- **Niri** — **Ohmyniri**, **Niri Noctalia**, **Niri Dank Material Shell**
+- **Hyprland** — with the **Dank Material Shell** (DMS), **Noctalia**,
+  **Caelestia** or **Impasto** shell
+- **Niri** — with **Dank Material Shell** or **Noctalia**
 - **Sway** (swayfx), **Wayfire**, **River**, **Labwc**, **Mango**, **Scroll**,
   **Dwl**
 

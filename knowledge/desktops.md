@@ -15,20 +15,21 @@ The default Kiro ISO ships **two** environments, both X11:
 Pick between them on the **SDDM** login screen; SDDM remembers the last
 session. A separate **Plasma ISO** ships the fully themed KDE Plasma edition.
 Kiro boots **X11 by default**; Wayland is optional (see
-[wayland.md](./wayland.md)), and the KiroTux line has a Wayland ISO per
-desktop (see [kirotux.md](./kirotux.md)).
+[wayland.md](./wayland.md)), and KiroTux has an ISO per
+desktop, Wayland or X11 (see [kirotux.md](./kirotux.md)).
 
 ## Everything else comes through ATT
 
 ArchLinux Tweak Tool installs the other environments on demand. In total ATT
 offers **29** (the two on the ISO plus **27 more**).
 
-**ATT → Desktop** (15, chosen from a dropdown):
+**ATT → Desktop** (16, chosen from a dropdown):
 
 - Full desktops: **XFCE**, **Plasma**, **GNOME**, **Cinnamon**, **MATE**,
   **Budgie**
 - X11 tiling WMs: **ohmychadwm**, **chadwm**, **awesome**, **bspwm**,
-  **dusk**, **hlwm** (herbstluftwm), **i3**, **leftwm**, **qtile**
+  **dusk**, **hlwm** (herbstluftwm), **i3**, **leftwm**, **qtile**,
+  **xmonad**
 
 Most install with a Kiro config package (`kiro-<name>`); Plasma, GNOME and
 Budgie install without one (after Plasma, ATT suggests the optional
@@ -36,7 +37,7 @@ Budgie install without one (after Plasma, ATT suggests the optional
 cleanly needs a reinstall, and ATT warns first. There are also
 "Install all desktops" and "Install all twms" buttons.
 
-**ATT → Desktop - Wayland** (14): see [wayland.md](./wayland.md).
+**ATT → Desktop - Wayland** (13): see [wayland.md](./wayland.md).
 
 ## Known quirks
 

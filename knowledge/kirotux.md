@@ -1,8 +1,10 @@
-# KiroTux — Kiro on Wayland
+# KiroTux — one ISO per desktop
 
-KiroTux is the Wayland line of Kiro. Kiro itself grew up on X11 (XFCE,
-ohmychadwm and a long line of tiling window managers) and still boots X11 by
-default. KiroTux is where the Wayland desktops get their own ISO.
+KiroTux gives each desktop its own ISO, built on the same Arch base and the same
+tools as Kiro, with its own installer and a premium settings app. It started
+with Wayland desktops only; since then XFCE, Cinnamon, Plasma, GNOME and the X11
+tiling window managers joined. Ask which edition the user runs: some are X11,
+some are Wayland (see the table).
 
 Home page: https://kiroproject.be/kirotux.html
 
@@ -10,21 +12,23 @@ Home page: https://kiroproject.be/kirotux.html
 
 - **Same base as Kiro**: pure Arch underneath, the same kernels and the same
   ArchLinux Tweak Tool. If you know Kiro, you know your way around.
-- **One ISO per desktop**: each edition is its own ISO for one Wayland
-  compositor and its shell, tested as a whole.
-- **Its own Calamares installer**, built for the Wayland ISOs (steps across
+- **One ISO per desktop**: each edition is its own ISO for one desktop, Wayland
+  or X11, tested as a whole.
+- **Its own Calamares installer**, built for the KiroTux ISOs (steps across
   the top), not a copy of the Kiro installer.
-- **A leaner app set**, curated for Wayland.
-- **A premium settings app per edition** (Kirotux Hyprland Premium, Kirotux
-  Niri Premium, Kirotux Wayfire Premium), opened with `Ctrl` + `Alt` + `H`:
-  look, windows, displays (a wrong display setting reverts after 15 seconds),
+- **A leaner app set**: untick the apps you don't need in the installer.
+- **A premium settings app per edition** (for Hyprland, Niri, Wayfire,
+  XFCE, Cinnamon, Plasma and GNOME, and KiroTux Premium for the X11 tiling window
+  managers), opened with `Ctrl` + `Alt` + `H`. It changes the whole look in one
+  click; the Hyprland, Niri and Wayfire apps also cover
+  windows, displays (a wrong display setting reverts after 15 seconds),
   presets with undo, keyboard/mouse/touchpad, startup apps, power, night light
   and keys, without editing config files. Every page is described on the
   [Premium Settings App wiki page](https://github.com/kirodubes/kiro-discussions/wiki/Premium-Settings-App).
 
 ## The editions
 
-| # | Edition | Compositor + shell | Page |
+| # | Edition | Desktop | Page |
 |---|---------|--------------------|------|
 | 1 | Hyprland DMS | Hyprland + DankMaterialShell (Material 3, colours follow the wallpaper) | https://kiroproject.be/kirotux-hyprland-dms.html |
 | 2 | Niri DMS | Niri (scrolling tiling) + DankMaterialShell | https://kiroproject.be/kirotux-niri-dms.html |
@@ -33,6 +37,22 @@ Home page: https://kiroproject.be/kirotux.html
 | 5 | Wayfire | Wayfire with 3D effects (cube, expo, wobbly windows, blur) | https://kiroproject.be/kirotux-wayfire.html |
 | 6 | Hyprland impasto | Hyprland + impasto (island bar, desktop widgets, liquid-glass look) | https://kiroproject.be/kirotux-hyprland-impasto.html |
 | 7 | Hyprland Caelestia | Hyprland + Caelestia (side bar, dashboard, panels sliding in from the edges) | https://kiroproject.be/kirotux-hyprland-caelestia.html |
+| 8 | XFCE | XFCE, X11 | https://kiroproject.be/kirotux-xfce.html |
+| 9 | Awesome | Awesome tiling window manager, X11 | https://kiroproject.be/kirotux-awesome.html |
+| 10 | Bspwm | Bspwm tiling window manager, X11 | https://kiroproject.be/kirotux-bspwm.html |
+| 11 | Qtile | Qtile, set up in one Python file, X11 | https://kiroproject.be/kirotux-qtile.html |
+| 12 | i3 | i3 tiling window manager, X11 | https://kiroproject.be/kirotux-i3.html |
+| 13 | Leftwm | Leftwm, written in Rust, X11 | https://kiroproject.be/kirotux-leftwm.html |
+| 14 | Ohmychadwm | Kiro's own tiling desktop, built on chadwm and dwm, X11 | https://kiroproject.be/kirotux-ohmychadwm.html |
+| 15 | Chadwm | Chadwm, dwm with a modern bar, X11 | https://kiroproject.be/kirotux-chadwm.html |
+| 16 | Dusk | Dusk, a dwm fork set up in one text file, X11 | https://kiroproject.be/kirotux-dusk.html |
+| 17 | Herbstluftwm | Herbstluftwm, the screen cut into frames, X11 | https://kiroproject.be/kirotux-herbstluftwm.html |
+| 18 | Xmonad | Xmonad, arranges the windows for you, X11 | https://kiroproject.be/kirotux-xmonad.html |
+| 19 | Cinnamon | Cinnamon with its own apps, X11 and Wayland sessions | https://kiroproject.be/kirotux-cinnamon.html |
+| 20 | Plasma | KDE Plasma with KDE's own apps, Wayland | https://kiroproject.be/kirotux-plasma.html |
+| 21 | GNOME | GNOME with its own apps, six desktop layouts, Wayland | https://kiroproject.be/kirotux-gnome.html |
+
+Editions 1 to 7 are Wayland.
 
 New editions are announced on YouTube, Patreon and Ko-fi first. The overview
 page always has the current list and ISO versions — point users there rather
@@ -64,7 +84,7 @@ https://github.com/kirodubes/kiro-discussions/wiki/Updating
 On a normal Kiro install you can also add a Wayland desktop: ArchLinux Tweak
 Tool installs the Kiro Wayland desktop packages (Hyprland, Niri, Sway, Wayfire
 and more). See [wayland.md](./wayland.md). The difference: KiroTux is a complete,
-tested Wayland ISO with its own installer and premium settings app; the ATT
+tested ISO for that one desktop with its own installer and premium settings app; the ATT
 route adds a Wayland session to an X11-first Kiro system.
 
 ## Kiro Atelier

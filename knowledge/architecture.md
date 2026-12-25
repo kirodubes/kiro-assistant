@@ -15,8 +15,8 @@ partner. No telemetry of any kind.
 - Two Kiro ISOs: the **default ISO** (XFCE + ohmychadwm, X11) and the
   **Plasma ISO**. Every other desktop comes through ArchLinux Tweak Tool
   afterwards (see [desktops.md](./desktops.md)).
-- **KiroTux** is the Wayland line: one ISO per Wayland desktop (see
-  [kirotux.md](./kirotux.md)).
+- **KiroTux** is one ISO per desktop, Wayland or X11, with a premium settings
+  app (see [kirotux.md](./kirotux.md)).
 - Monthly releases. Each ISO ships **two kernels** (default + fallback), and the
   pair changes per release (see [kernels.md](./kernels.md)).
 - The **Kiro ISO Builder** (https://kiroproject.be/byoi.html) builds your own

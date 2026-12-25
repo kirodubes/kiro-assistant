@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026.12.25
+
+### What Changed
+- KiroTux is no longer described as Wayland only: all 21 editions are listed, with X11 or Wayland and a link to their page.
+- The desktops in ATT are right again: 16 on the Desktop page (Xmonad was missing) and 13 on the Wayland page. The Wayland list no longer offers plain Hyprland and Ohmyniri, which are retired; Caelestia and Impasto are added.
+- Six newer `kiro-*` commands are explained, among them the check of AUR packages before paru or yay builds them.
+
+### Technical Details
+- `build/check-knowledge.py` reported 21 differences; it now reports none. It only counts the Wayland desktops, so the two wrong names were found by comparing with ATT's own list.
+
+### Files Modified
+- `CLAUDE.md`, `knowledge/kirotux.md`, `knowledge/architecture.md`, `knowledge/desktops.md`, `knowledge/wayland.md`, `knowledge/tools.md`, `CHANGELOG.md`
+
 ## 2026.12.23
 
 ### What Changed

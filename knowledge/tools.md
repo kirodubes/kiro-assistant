@@ -34,6 +34,17 @@ before running it; the ones that change the system ask for `sudo`.
 | `kiro-get-mirrors` | The same with reflector. |
 | `kiro-fix-pacman-conf` | `/etc/pacman.conf` broken or hand-edited into trouble: resets it to the Kiro default. |
 
+## Checking AUR packages before a build
+
+| Command | When to use it |
+|---|---|
+| `kiro-aur-check` | Shows the risky lines of an AUR package before it is built. paru and yay run it by themselves when the check is on; by hand: `kiro-aur-check <folder with the PKGBUILD>`. On a dangerous finding it asks before going on. |
+| `kiro-paru-aur-check` | Switches that check on or off for paru: `--enable`, `--disable`, `--status`. |
+| `kiro-yay-aur-check` | The same for yay (version 13 or newer), per user. |
+
+In ATT: **Pacman** page, section **AUR check**. The check helps, but it is no
+guarantee: still read the PKGBUILD.
+
 ## Configs and setup
 
 | Command | When to use it |
@@ -44,6 +55,9 @@ before running it; the ones that change the system ask for `sudo`.
 | `kiro-set-cores` / `kiro-set-cores-min1` / `kiro-set-cores-min2` | Faster AUR builds: makepkg uses all cores, all minus one, or all minus two. |
 | `kiro-pci-latency` | Sets a uniform PCI latency timer. Only useful on some older hardware. |
 | `kiro-get-nemesis` | Clones the arcolinux-nemesis bootstrap scripts into your home (advanced users). |
+| `kiro-seed-config` | Runs by itself at login on the tiling window managers: copies a desktop's config from `/etc/skel` when it is missing. Never overwrites. |
+| `kiro-aur-check-notice` | Runs by itself: tells you once that the AUR check exists. |
+| `kiro-strip-install-secrets` | Runs by itself after an update: blanks passwords an older installer left in `/var/log/Calamares-install.json`. |
 | `kiro-keep-kirotux-repo` | KiroTux only: keeps `[kirotux_repo]` in pacman.conf. Does nothing on Kiro. |
 
 ## NVIDIA
