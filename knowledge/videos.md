@@ -301,11 +301,12 @@ a topic by keyword in the title).
 
 ## 3. Older Kiro videos (release history and earlier how-tos)
 
-Earlier Kiro videos — 125 of them, newest first. These cover
+Earlier Kiro videos — 126 of them, newest first. These cover
 past ISO releases, build walkthroughs, and earlier workflows. Some
 reference older tooling, so treat them as background rather than current
 instructions.
 
+- [KIROTUX 065 : Install KiroTux MATE: Lean MATE Desktop ISO, 230 Themes and Premium App Tour](https://youtu.be/P6zLoNlhxD8) — KiroTux MATE is released. In this video we install the MATE desktop from its own lean ISO, in German this time, and then make it our own with one-click themes, a new bar and a dock. FROM BOOT MENU TO DESKTOP The lines in the boot menu matter. The first one is for virtual…
 - [KIROTUX 064 : Install KiroTux GNOME: offline installer, six desktop layouts, 230 one-click looks](https://youtu.be/ebSqR7eEBW0) — KiroTux GNOME is here, on Christmas Day. It is a lean, ready-to-install ISO with the GNOME 51 desktop on Wayland, built on Kiro and Arch Linux. In this video I install it in a virtual machine, log in, and then change the whole desktop with the KiroTux GNOME Premium app. Why…
 - [KIROTUX 063 : Stuck in a game? New Walkthroughs page in Gaming Tweak Tool Premium + TrackMania](https://youtu.be/-twpNWSy9P0) — Stuck in a Steam game and no idea what to do next? Gaming Tweak Tool Premium now has a Walkthroughs page: help for the games you have installed, one click away. After that we race TrackMania Nations Forever on Kiro. WHY THIS PAGE EXISTS I got stuck in Rise of the Tomb Raider. So…
 - [KIROTUX 062 : Rise of the Tomb Raider on Kiro: one Steam line for GameMode and MangoHud](https://youtu.be/Szf3LGryrU8) — Steam gaming on Kiro with Rise of the Tomb Raider: GameMode for full speed, MangoHud to see your FPS and temperatures, and one key to save a clip. Gaming Tweak Tool Premium puts it all together, and then we simply play. FROM STEAM TO PLAYING Install Steam first, then open the…
