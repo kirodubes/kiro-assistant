@@ -2,7 +2,7 @@
 
 KiroTux gives each desktop its own ISO, built on the same Arch base and the same
 tools as Kiro, with its own installer and a premium settings app. It started
-with Wayland desktops only; since then XFCE, Cinnamon, Plasma, GNOME and the X11
+with Wayland desktops only; since then XFCE, Cinnamon, Plasma, GNOME, MATE and the X11
 tiling window managers joined. Ask which edition the user runs: some are X11,
 some are Wayland (see the table).
 
@@ -18,7 +18,7 @@ Home page: https://kiroproject.be/kirotux.html
   the top), not a copy of the Kiro installer.
 - **A leaner app set**: untick the apps you don't need in the installer.
 - **A premium settings app per edition** (for Hyprland, Niri, Wayfire,
-  XFCE, Cinnamon, Plasma and GNOME, and KiroTux Premium for the X11 tiling window
+  XFCE, Cinnamon, Plasma, GNOME and MATE, and KiroTux Premium for the X11 tiling window
   managers), opened with `Ctrl` + `Alt` + `H`. It changes the whole look in one
   click; the Hyprland, Niri and Wayfire apps also cover
   windows, displays (a wrong display setting reverts after 15 seconds),
@@ -51,6 +51,7 @@ Home page: https://kiroproject.be/kirotux.html
 | 19 | Cinnamon | Cinnamon with its own apps, X11 and Wayland sessions | https://kiroproject.be/kirotux-cinnamon.html |
 | 20 | Plasma | KDE Plasma with KDE's own apps, Wayland | https://kiroproject.be/kirotux-plasma.html |
 | 21 | GNOME | GNOME with its own apps, six desktop layouts, Wayland | https://kiroproject.be/kirotux-gnome.html |
+| 22 | MATE | MATE with its own apps, nine layouts for bars and dock, X11 | https://kiroproject.be/kirotux-mate.html |
 
 Editions 1 to 7 are Wayland.
 

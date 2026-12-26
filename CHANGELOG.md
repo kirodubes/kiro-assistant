@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026.12.26
+
+### What Changed
+- KiroTux MATE is in the list of KiroTux editions, the 22nd: MATE with its own apps, nine layouts, on X11.
+
+### Technical Details
+- Table row and the two sentences that name the full desktops.
+
+### Files Modified
+- `knowledge/kirotux.md`, `CHANGELOG.md`
+
 ## 2026.12.25
 
 ### What Changed
