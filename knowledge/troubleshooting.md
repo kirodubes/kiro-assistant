@@ -28,6 +28,11 @@ Discussions with their hardware and the entries they tried.
 
 ## The installed system won't boot
 
+**Black screen after an update, on a laptop with two graphics chips?** First read
+the first point of [Graphics / NVIDIA](#graphics--nvidia): since December 2026 the
+usual cause is X.Org 26.1.0, solved by `Ctrl` + `Alt` + `F3`, `sudo pacman -Syu`,
+`reboot`. Choosing another kernel or reinstalling the NVIDIA driver does not help.
+
 - systemd-boot (UEFI) and GRUB (BIOS) list every installed kernel: pick the
   other kernel. That is why Kiro installs two. See [kernels.md](./kernels.md).
 - Rolled back an update? **Timeshift** ships; on btrfs ATT's Btrfs page sets up
@@ -38,6 +43,14 @@ Discussions with their hardware and the entries they tried.
 
 ## Graphics / NVIDIA
 
+- **Black screen after an update in December 2026 on a laptop with two graphics
+  chips** (Intel + AMD, or Intel + NVIDIA with the open nouveau driver): a fault
+  in Arch's X.Org server 26.1.0, not in Kiro. `Ctrl` + `Alt` + `F3`, log in,
+  `sudo pacman -Syu`, `reboot`: `kiro-system-files` 26.12-21 and newer switches
+  the extra X screen off on such laptops at every start
+  (`kiro-xorg-headless-gpu`). Another kernel does not help here. By hand: a file
+  in `/etc/X11/xorg.conf.d/` with `Option "AutoAddGPU" "false"` in
+  `Section "ServerFlags"`. Not with NVIDIA's own driver.
 - Installed with the open-drivers entry and want NVIDIA now? No reinstall:
   `kiro-hwd detect`, then `sudo kiro-hwd install`. It picks
   `nvidia-open-dkms` (Turing+), `nvidia-580xx-dkms` (Maxwell/Pascal/Volta), or
@@ -59,10 +72,11 @@ Discussions with their hardware and the entries they tried.
 - **"Xfce Session (Wayland)" gives a black screen** → not a Kiro setting; it is
   XFCE's experimental Wayland mode. Pick the plain **Xfce Session** at login.
 - **Plasma installed through ATT looks black** → comment out the
-  `QT_QPA_PLATFORMTHEME`, `QT_STYLE_OVERRIDE` and `GTK_THEME` lines in
-  `/etc/environment`, then log out. See [faq.md](./faq.md).
-- **Want a light theme** → change `GTK_THEME=Arc-Dawn-Dark` to `GTK_THEME=Arc`
-  in `/etc/environment`, log out and in.
+  `QT_QPA_PLATFORMTHEME` line (and `QT_STYLE_OVERRIDE` and `GTK_THEME` on
+  installs older than v26.11.01) in `/etc/environment`, then log out. See [faq.md](./faq.md).
+- **Want a light theme** → Xfce: Settings → Appearance → Arc-Dawn. More themes:
+  ATT → **Celestial themes** or **Arc themes**. If the choice does not stick,
+  remove an old `GTK_THEME` line from `/etc/environment` and log out.
 - **A desktop config is broken, or new defaults didn't arrive after an update**
   → `kiro-skell` restores the defaults from `/etc/skel`, with a backup.
   Updates change `/etc/skel`, never the user's home.

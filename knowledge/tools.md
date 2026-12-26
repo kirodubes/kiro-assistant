@@ -34,6 +34,12 @@ before running it; the ones that change the system ask for `sudo`.
 | `kiro-get-mirrors` | The same with reflector. |
 | `kiro-fix-pacman-conf` | `/etc/pacman.conf` broken or hand-edited into trouble: resets it to the Kiro default. |
 
+## Laptops with a graphics chip without outputs
+
+`kiro-xorg-headless-gpu` runs by itself at every start (a systemd service): it keeps
+X.Org 26.1.0 from crashing on laptops whose second graphics chip has no screen
+outputs. Nothing to do by hand; see [troubleshooting.md](./troubleshooting.md).
+
 ## Checking AUR packages before a build
 
 | Command | When to use it |

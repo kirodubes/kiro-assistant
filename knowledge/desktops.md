@@ -43,11 +43,15 @@ cleanly needs a reinstall, and ATT warns first. There are also
 
 - **Plasma installed on top of XFCE looks black**: Kiro's `/etc/environment`
   theming variables override Plasma's theme. Comment out
-  `QT_QPA_PLATFORMTHEME`, `QT_STYLE_OVERRIDE` and `GTK_THEME`, log out.
+  `QT_QPA_PLATFORMTHEME` (and, on installs older than v26.11.01,
+  `QT_STYLE_OVERRIDE` and `GTK_THEME`), log out.
 - **"Xfce Session (Wayland)" gives a black screen**: XFCE's own experimental
   Wayland mode, not a Kiro session. Pick the plain **Xfce Session**.
-- **Dark everywhere**: deliberate (`GTK_THEME=Arc-Dawn-Dark` in
-  `/etc/environment`); `GTK_THEME=Arc` is the light sibling.
+- **Dark everywhere**: deliberate, Kiro starts with the Arc-Dawn-Dark theme.
+  Since v26.11.01 it is no longer forced: pick another one in the desktop's own
+  settings (Xfce: Settings → Appearance; Arc-Dawn is the light sibling). Older
+  installs may still have a `GTK_THEME` line in `/etc/environment` that wins
+  over that choice: remove it, then log out.
 
 ## Where configs live
 

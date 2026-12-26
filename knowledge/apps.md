@@ -15,6 +15,7 @@ Kiro ISO already has it; anything else installs with
 | **Fastfetch Tweak Tool** (`fastfetch-tweak-tool`) | Edits fastfetch: modules and order, 500+ logos, colours, presets, live preview, shell-startup hookup. Writes `~/.config/fastfetch/config.jsonc`. | `fastfetch-tweak-tool` | yes |
 | **Fish Tweak Tool** (`fish-tweak-tool`) | Configures the fish shell: prompts (Tide, Starship, Hydro, Pure), fisher plugins, colour themes, abbreviations, greeting. No sudo needed. | `fish-tweak-tool` | yes |
 | **Ohmychadwm Tweak Tool** (`ohmychadwm-tweak-tool`) | One window for ohmychadwm: look (GTK/icons/cursor/font, light/dark, bar theme), bar and gaps, wallpaper, displays, mouse/touchpad, startup and default apps, key list. X11. | `Ctrl` + `Alt` + `X`, `oma`, or `ohmychadwm-tweak-tool` | yes (comes with ohmychadwm) |
+| **Gaming Tweak Tool** (`gaming-tweak-tool`) | Gets Steam working: 32-bit repository, matching drivers, Steam and GameMode in one go; a page with more than fifty Linux games to install. Free; Gaming Tweak Tool Premium (with a donation) adds a live monitor, game modes, clips and more. | `gaming-tweak-tool`, `Super` + `Ctrl` + `Shift` + `G` | yes |
 | **Kiro Keybindings** (`kiro-keybindings`) | Searchable keybindings cheatsheet: detects the running tiling WM and shows its `keybindings.txt` as an overlay; type to filter, `Esc` closes. | `kiro-keybindings` | yes |
 | **Kiro Power Menu** (`kiro-powermenu`) | rofi power menu (logout, shutdown, restart, lock, suspend) for window managers without one. | `kiro-powermenu` | yes (with ohmychadwm) |
 | **Calamares Tweak Tool** (`kiro-calamares-tweak-tool`) | Live-ISO only, for experts: sets the installer's bootloader (e.g. GRUB instead of systemd-boot) and encryption options, then launches the installer. | `calamares-tweak-tool` in the live session | yes (live ISO) |
@@ -83,4 +84,5 @@ in [tools.md](./tools.md).
   (dolphin, konsole, keybindings, servicemenus, system-settings,
   window-management) are Plasma defaults, not themes.
 
-Switch themes and icons from ATT's **Themes**, **Icons** or **Themer** pages.
+Install themes and icons from ATT's **Arc themes**, **Celestial themes** and
+**Icons** pages; choose them in the desktop's own settings ([howto.md](./howto.md)).

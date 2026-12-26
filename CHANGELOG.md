@@ -3,12 +3,16 @@
 ## 2026.12.26
 
 ### What Changed
+- **Better answers to common questions:** changing the theme (it sent people to ATT's Themer page, which applies no themes, and to a `GTK_THEME` line that is gone
+  since v26.11.01), Steam (Gaming Tweak Tool), a dock (Plank), encryption during the install (off until Calamares Tweak Tool turns it on), and the black screen
+  after the December update on laptops with two graphics chips.
 - KiroTux MATE is in the list of KiroTux editions, the 22nd: MATE with its own apps, nine layouts, on X11.
 
 ### Technical Details
 - Table row and the two sentences that name the full desktops.
 
 ### Files Modified
+- `knowledge/` (howto, troubleshooting, install, att, apps, tools, desktops, architecture; faq from the website)
 - `knowledge/kirotux.md`, `CHANGELOG.md`
 
 ## 2026.12.25

@@ -209,6 +209,35 @@ user gets new defaults on an existing account.
 
 ## Switch to a light theme
 
-Change `GTK_THEME=Arc-Dawn-Dark` to `GTK_THEME=Arc` in `/etc/environment`
-(`sudoedit /etc/environment`), then log out and in. Pick a matching icon theme
-in ATT afterwards.
+Xfce: **Settings → Appearance**, choose **Arc-Dawn**. Ohmychadwm: Ohmychadwm
+Tweak Tool → **Themes**, pick a light look. Pick a matching icon theme in ATT
+afterwards. On installs older than v26.11.01 a `GTK_THEME` line in
+`/etc/environment` can win over the choice: remove it, then log out and in.
+
+## Change the theme
+
+- **Ohmychadwm:** `Ctrl` + `Alt` + `H` opens Ohmychadwm Tweak Tool; **Themes** has
+  eighteen looks, one click each (wallpaper, bar, borders, GTK theme, icons,
+  cursor, and the login screen if you want).
+- **Xfce:** install a theme in ATT (**Celestial themes**, 65, or **Arc themes**,
+  57; icons on **Icons Surfn** and **Icons Neo Candy**), then choose it in
+  **Settings → Appearance** and **Settings → Window Manager**.
+- **KiroTux:** the edition's own Premium settings app, page **Themes** (or
+  **Looks**): one click changes the whole desktop.
+- ATT's **Themer** page does not apply themes itself: it opens Kiro TWM Tweak Tool
+  for the tiling window managers.
+
+## Steam and games
+
+Open **Gaming Tweak Tool** (menu, or `Super` + `Ctrl` + `Shift` + `G`). It checks
+the 32-bit repository, the graphics drivers and Steam, and sets up what is
+missing in one go. The **Games** page installs more than fifty Linux games,
+emulators and game engines.
+
+## A dock at the bottom of the screen
+
+From the January 2027 ISO (v27.01.01) the **Plank** dock is on the Kiro ISO: open
+**Plank** from the menu. On an older install: `sudo pacman -S plank-reloaded-git`
+(chaotic-aur). 200 dock themes are already there (`kiro-plank-themes`): hold
+`Ctrl` and right-click the dock → **Preferences**. To start it at every login, add
+`plank` in ATT → **Autostart** or the desktop's own startup list.

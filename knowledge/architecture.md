@@ -47,7 +47,8 @@ See [packages.md](./packages.md).
 - **Snapshots:** Timeshift ships; btrfs installs get snapper through ATT.
 - **Idle (XFCE):** the screen blanks after 15 minutes; there is no automatic
   lock.
-- **Look:** dark by default (`GTK_THEME=Arc-Dawn-Dark` in `/etc/environment`).
+- **Look:** dark by default (Arc-Dawn-Dark, Surfn Kiro icons). Not forced since
+  v26.11.01: the desktop's own theme settings decide.
 
 ## The Kiro tools
 

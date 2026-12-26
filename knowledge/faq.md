@@ -27,7 +27,7 @@ Kiro is built by Erik Dubois — the creator of ArcoLinux, who has spent years 
 
 ### How is Kiro different from CachyOS, Garuda, EndeavourOS, or other Arch-based systems?
 
-They're all Arch-based, just with different priorities. CachyOS is performance-first — a custom scheduler and its own optimized repos. Garuda leans gaming, with heavy GUI theming. EndeavourOS stays deliberately close to upstream Arch with a light touch. Kiro ships the stock linux kernel by default with linux-lts alongside (CachyOS or Zen kernels are one pick away in the Kiro ISO Builder) and sane defaults, while keeping the userland close to upstream Arch. It adds chaotic-aur for pre-built AUR binaries, its own nemesis_repo, the ArchLinux Tweak Tool, and AI-assisted development. Less gaming and ricing, more a curated, learnable Arch you can daily-drive.
+They're all Arch-based, just with different priorities. CachyOS is performance-first — a custom scheduler and its own optimized repos. Garuda leans gaming, with heavy GUI theming. EndeavourOS stays deliberately close to upstream Arch with a light touch. Kiro ships the CachyOS kernel (linux-cachyos) by default with linux-lts alongside (the stock or Zen kernel is one pick away in the Kiro ISO Builder) and sane defaults, while keeping the userland close to upstream Arch. It adds chaotic-aur for pre-built AUR binaries, its own nemesis_repo, the ArchLinux Tweak Tool, and AI-assisted development. Less gaming and ricing, more a curated, learnable Arch you can daily-drive.
 
 ### Why two kernels — and why does the pair change from month to month?
 
@@ -35,7 +35,7 @@ Every Kiro ISO ships two kernels: one boots by default, the other is installed a
 
 The pair is chosen per release and deliberately changes from month to month, so the stock, LTS, Zen, CachyOS and hardened kernels all get real use on real installs. Each release card on the [release notes page](https://kiroproject.be/releases.html) lists the kernels that ISO shipped. This month:
 
-- linux — the default. The stock Arch kernel from [core], kept close to mainline, with security fixes landing quickly.
+- linux-cachyos — the default. CachyOS’s tuned kernel with the BORE scheduler, from the cachyos repo, following the newest mainline release.
 
 - linux-lts — the fallback. The long-term-support kernel, also from [core]: an older, slower-moving branch that is a known-safe boot option if the newest kernel ever misbehaves after an update.
 
@@ -73,25 +73,25 @@ Kiro's boot menu offers three driver choices, and the one you pick decides what 
 
 - NVIDIA proprietary, modern (driver=nonfree) — keeps NVIDIA's open kernel modules (nvidia-open-dkms), recommended for Turing / RTX 20-series and newer. No detection step — the fastest path if you know you have a modern card.
 
-- NVIDIA proprietary, auto-detect (driver=nonfreechwd) — runs chwd, which detects your exact GPU and installs the right driver, including the legacy branch for older cards.
+- NVIDIA proprietary, auto-detect (driver=nonfreechwd) — runs kiro-hwd, Kiro's own driver picker. It detects your GPU and installs the right driver: the open modules for Turing and newer, the 580xx branch for Maxwell, Pascal and Volta, and the free nouveau driver for Kepler and older. Hybrid laptops also get the PRIME offload tools.
 
-Installed on the open entry and want NVIDIA now? No reinstall needed — run chwd on the running system:
+Installed on the open entry and want NVIDIA now? No reinstall needed — run kiro-hwd on the running system:
 
-- chwd --list — show the profile your GPU wants
+- kiro-hwd detect — show your GPUs and the driver it would pick
 
-- sudo chwd -a — install it automatically
+- sudo kiro-hwd install — install that driver
 
-The proprietary profiles chwd can install: nvidia-open-dkms (modern, Turing / RTX 20-series+), nvidia-dkms-580xx (current branch), nvidia-dkms-470xx (legacy, for older cards the current branch dropped), and the .prime variant of each for hybrid-graphics laptops. For cards too old even for 470xx, chwd falls back to the open driver. The same tool sets up AMD, Intel, and VM guests too.
+What kiro-hwd can install: nvidia-open-dkms (Turing / RTX 20-series and newer), the nvidia-580xx-dkms branch (Maxwell, Pascal and Volta, for example GTX 900 and 10-series cards), and nvidia-prime with switcheroo-control on laptops that pair NVIDIA with Intel or AMD graphics. Kepler and older cards stay on the free nouveau driver the ISO already ships.
 
 ### Is the proprietary NVIDIA driver verified on modern cards (RTX 20-series and newer)?
 
-Yes for the modern path, not yet for the auto-detect path — and we'll be straight about the difference:
+Yes, both paths have been checked on real NVIDIA hardware:
 
 - The “NVIDIA proprietary, modern” entry (driver=nonfree) keeps the baked nvidia-open-dkms with no detection step. This path is verified on real modern NVIDIA hardware — the recommended pick for RTX 20-series and newer.
 
-- The “NVIDIA proprietary, auto-detect” entry (driver=nonfreechwd) lets chwd pick and install the driver. We've verified its install logic, but not yet end-to-end on real NVIDIA hardware — a VM routes to the VirtualBox profile, so chwd's proprietary install is a known limitation pending a real-hardware pass.
+- The “NVIDIA proprietary, auto-detect” entry (driver=nonfreechwd) lets kiro-hwd pick and install the driver. Verified end-to-end on a GTX 1050 Ti laptop: it installed the 580xx branch with PRIME offload, the desktop runs on the Intel GPU and prime-run hands work to the NVIDIA card.
 
-If you pick a NVIDIA entry and something's off (a black screen), from a working session: confirm kernel headers (linux-headers or linux-lts-headers), re-run sudo chwd -a, and check dkms status reads nvidia … installed (not added) with nvidia-smi seeing the card. We'll mark the auto-detect path verified once confirmed on real hardware — reports from your card welcome.
+If you pick a NVIDIA entry and something's off (a black screen), from a working session: confirm kernel headers (linux-cachyos-headers or linux-lts-headers), re-run sudo kiro-hwd install, and check dkms status reads nvidia … installed (not added) with nvidia-smi seeing the card. Reports from your card are welcome.
 
 ### What are the hardware requirements?
 
@@ -111,11 +111,11 @@ It's not off the table forever. If Kiro grows to where a swarm would actually st
 
 ### How many Kiro ISOs are there, and what's in each?
 
-Just two.
+One: the official ISO.
 
 - The default ISO — what the [Download](https://kiroproject.be/#download) button gives you (SourceForge's /files/latest/). It ships Xfce + Ohmychadwm, the Calamares installer, the nemesis_repo, and the full Kiro app suite (ATT and friends). From there the ArchLinux Tweak Tool installs any of the other desktops on demand.
 
-- The Plasma ISO — the fully-themed KDE Plasma edition, in the [Plasma folder on SourceForge](https://sourceforge.net/projects/kiro/files/Plasma/).
+Want an ISO with only Plasma or only Ohmychadwm? Build it yourself with the [Kiro ISO Builder](https://kiroproject.be/byoi.html).
 
 The shipped kernels can change from build to build, so for the exact contents of any release check the package list (the .pkglist.txt file) next to the ISO on SourceForge.
 
@@ -133,7 +133,7 @@ Kiro ships ATT, which installs any of 29 desktops on demand:
 
 - 9 X11 tilers
 
-Awesome · Bspwm · Chadwm · Dusk · Hlwm · I3 · Leftwm · Ohmychadwm · Qtile
+Awesome · Bspwm · Chadwm · Dusk · Hlwm · i3 · Leftwm · Ohmychadwm · Qtile
 
 - 14 Wayland sessions
 
@@ -157,17 +157,15 @@ Full walkthrough: [XFCE Wayland session black screen — don't click it](https:
 
 ### I installed KDE Plasma through ATT and it looks black — how do I get Plasma's own theme back?
 
-That's expected — and it's not a Plasma bug. Kiro ships XFCE as the default desktop, and the default has to look right the moment you boot. Part of that polish is a small set of theming variables in /etc/environment that unify how Qt and GTK applications look so nothing clashes out of the box — the same approach the [ArchWiki](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications) documents.
+That's expected — and it's not a Plasma bug. Kiro ships XFCE as the default desktop, and the default has to look right the moment you boot. Part of that polish is one theming line in /etc/environment that makes Qt applications follow the same look as the GTK ones, so nothing clashes out of the box — the approach the [ArchWiki](https://wiki.archlinux.org/title/Uniform_look_for_Qt_and_GTK_applications) documents.
 
-The catch: those variables work system-wide. When you install Plasma on top, Plasma has its own theming engine — but the XFCE-tuned variables override it. That's where the unexpected black comes from.
+The catch: that line works system-wide. When you install Plasma on top, Plasma has its own theming engine — but the XFCE-tuned line overrides it for Qt apps. That's where the unexpected black comes from.
 
-The fix takes about a minute. Open /etc/environment, comment out the three theming lines with a #, then log out or reboot:
+The fix takes about a minute. Open /etc/environment, comment out the theming line with a #, then log out or reboot:
 
 ```
-# /etc/environment — comment these three out for Plasma
+# /etc/environment — comment this out for Plasma
 #QT_QPA_PLATFORMTHEME=qt5ct
-#QT_STYLE_OVERRIDE=kvantum
-#GTK_THEME=Arc-Dawn-Dark
 ```
 
 There's deliberately no one-click button — editing this by hand is what protects your XFCE look and lets you see exactly what each line does. ATT also warns you before installing a big desktop like Plasma or GNOME, because removing one again is a one-way, messy operation.
@@ -176,20 +174,15 @@ Full walkthrough: [Why KDE Plasma looks black on Kiro — and how to get the de
 
 ### Kiro is all dark — how do I switch to a light theme?
 
-Dark by default is a deliberate design choice — we like everything dark, so the whole desktop is set system-wide to the Arc-Dawn-Dark theme. File manager, menus, and applications all match out of the box. A viewer asked online about the black look, and that's the honest answer: nothing's wrong, it's intentional.
+Dark by default is a deliberate design choice — we like everything dark, so Kiro starts with the Arc-Dawn-Dark theme. File manager, menus, and applications all match out of the box. A viewer asked online about the black look, and that's the honest answer: nothing's wrong, it's intentional.
 
-Prefer a light desktop? Nothing is broken. The bright sibling in the same family is the plain Arc theme. People sometimes switch to it, notice it behaves a little differently, and assume something's off — it isn't, it's just a different look set in the same place.
+Prefer a light desktop? Nothing is broken, and since v26.11.01 the theme is no longer forced system-wide, so you simply pick another one. The bright sibling in the same family is Arc-Dawn.
 
-That place is the system-wide theme variable in /etc/environment (the same GTK_THEME line behind the Plasma question above). Press Super + Shift + Enter to open the file manager, and change the theme to whatever you like:
+- On Xfce: open Settings → Appearance and choose Arc-Dawn.
 
-```
-# /etc/environment — dark default …
-GTK_THEME=Arc-Dawn-Dark
-# … swap to the light sibling
-GTK_THEME=Arc
-```
+- On Ohmychadwm: press Ctrl + Alt + H to open the Ohmychadwm Tweak Tool, go to Look and set the style to Light.
 
-Then log out and log back in so the new look applies everywhere. That last step is the one people miss — without it you can sit there waiting, wondering why nothing changed.
+Some apps only pick up the new look after you log out and log back in — that's the step people miss.
 
 One thing to watch: once you switch, your icons may not match anymore. On a light desktop a dark-leaning icon set can read as too bright — pick an icon set that suits your new theme and you're back in full control of all the colours.
 
@@ -197,9 +190,9 @@ This is one of those settings tucked away on purpose — a hidden gem, not for 
 
 ### Is Kiro available in my language?
 
-Yes. The Kiro apps come in 14 languages: English, Dutch, German, French, Spanish, Italian, Brazilian Portuguese, Polish, Romanian, Hungarian, Turkish, Russian, Japanese and simplified Chinese. That covers the Arch Linux Tweak Tool, Kiro ISO Builder, Kiro News, KiroTux Drive and the ohmychadwm system menu, and on KiroTux the premium settings app too.
+Yes. The Kiro apps come in 14 languages: English, Dutch, German, French, Spanish, Italian, Brazilian Portuguese, Polish, Romanian, Hungarian, Turkish, Russian, Japanese and simplified Chinese. That covers the installer slideshow, the login screen, the Arch Linux Tweak Tool, the Ohmychadwm, Fish, Fastfetch and Alacritty Tweak Tools, ArchLinux Logout and BetterLockScreen, the Kiro ISO Builder, the Calamares Tweak Tool, Kiro News, KiroTux Drive and the ohmychadwm system menu, and on KiroTux the premium settings app too.
 
-They follow the system language you pick in the installer. To use another one, pick it in the language menu at the top right of the app and restart the app when it asks; Kiro News switches with the globe button on its page, and the ohmychadwm menu always follows the system language. The desktops, Firefox and the other apps follow their own upstream translations, and this website is available in English and seven other languages through the globe button at the top.
+They follow the system language you pick in the installer. To use another one, pick it in the language menu at the top right of the app and restart the app when it asks; Kiro News switches with the globe button on its page, and the ohmychadwm menu always follows the system language. The desktops, Firefox and the other apps follow their own upstream translations, and this website is available in the same 14 languages through the globe button at the top.
 
 ### Is it stable enough for daily use?
 
@@ -211,11 +204,12 @@ Like Arch — it's rolling. Update everything with sudo pacman -Syu (or through
 
 ### What if an update breaks something?
 
-Kiro ships Timeshift, so you can roll back to a snapshot you've taken — set it up once and snapshot before big changes, or put it on a schedule. Arch also lets you downgrade an individual package from the local cache. And when you need a hand, the YouTube channel and GitHub issues are there — see [Community](https://kiroproject.be/#community).
+Kiro ships Timeshift, so you can roll back to a snapshot you've taken — set it up once and snapshot before big changes, or put it on a schedule. The Arch Linux Tweak Tool helps too: its Maintenance page can Repair packages with missing or changed files and, under History, take a package back one version, and its Journal tab shows the system log as a table you can filter by boot, level and service, to see what happened before a freeze. And when you need a hand, the YouTube channel and GitHub issues are there — see [Community](https://kiroproject.be/#community).
 
 ### Can I use GRUB instead of systemd-boot? What about Limine or rEFInd?
 
 Yes to GRUB — choose it before you install. On UEFI, Kiro installs systemd-boot by default; in the live session, open Calamares Tweak Tool, pick GRUB, and launch the installer from there (it also pairs the right LUKS version if you encrypt). Legacy BIOS machines get GRUB automatically.
+Kiro keeps it working, too: after every GRUB or kernel update, kiro-bootloader-grub re-runs grub-install and rebuilds the boot menu for you.
 
 Most people want GRUB for snapshots — and here ATT makes life easy. Pick btrfs in the partitioning step, then open the Btrfs tab in ATT: one click installs and configures snapper + snap-pac (a snapshot pair on every pacman action, old pairs pruned automatically) and Btrfs Assistant to browse and restore. Want to pick a snapshot from the boot menu? Add grub-btrfs on a GRUB install.
 
@@ -241,7 +235,7 @@ Yes — Kiro runs the tuned daemon enabled by default, providing power profiles
 
 ### Can I remove the AI / Claude parts?
 
-Yes. The AI tooling is opt-in convenience, not a dependency. Remove the package with sudo pacman -R claude-code and delete the "Open Claude Here" entry from Thunar's right-click menu — the rest of the system is unaffected.
+Yes. The AI tooling is opt-in convenience, not a dependency. Remove Kiro Assistant and Claude Code together with sudo pacman -R kiro-assistant claude-code (Kiro Assistant needs Claude Code, so pacman won't remove one without the other) and delete the "Open Claude Here" entry from Thunar's right-click menu — the rest of the system is unaffected.
 
 ### Are the repos signed?
 
@@ -280,4 +274,4 @@ Yes — everything happens in public on GitHub. Pull requests, issues, and star
 
 ### Where do I get support?
 
-Bug reports and feature requests live on GitHub. For walkthroughs, tutorials, and release updates, the YouTube channel is the main channel — see [Community](https://kiroproject.be/#community) for links.
+Bug reports and feature requests live on GitHub. The quickest way to report one: Report a problem in the Arch Linux Tweak Tool copies a report with your private details removed and opens the Kiro Discussions board. For walkthroughs, tutorials, and release updates, the YouTube channel is the main channel — see [Community](https://kiroproject.be/#community) for links.

@@ -70,7 +70,11 @@ desktop. Steps:
    - a file system: **ext4** (default), **btrfs** or **xfs**;
    - swap: none, small (up to 4 GB), suspend (at least RAM size, enables
      hibernation) or a swap file. zram compressed memory is always on top;
-   - optional **encryption** (LUKS2).
+   - **encryption** (LUKS2) is **off, and the box is not shown**, until you turn
+     it on: before the install, open **Calamares Tweak Tool** in the live session,
+     enable encryption there and start the installer from it. The passphrase is
+     typed right there, on the partition page, next to the box. (KiroTux shows
+     the box right away.)
    The EFI partition needs at least 1 GiB (2 GiB recommended). GPT is used on
    UEFI, msdos on BIOS.
 5. **Users** — name, password, hostname. The root password is set to the same

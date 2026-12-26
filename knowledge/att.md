@@ -29,8 +29,8 @@ Step-by-step recipes with the button labels in every language:
 | **Backup** | Personal-file backup (Pika, Vorta) |
 | **Btrfs** | Snapshots with snapper + snap-pac + Btrfs Assistant, one click ("Enable snapshots"). Greyed out unless the root file system is btrfs |
 | **Celestial themes** | Celestial GTK themes |
-| **Desktop** | Install X11 desktops and window managers (15) — see [desktops.md](./desktops.md) |
-| **Desktop - Wayland** | Install Kiro Wayland configs (14) — see [wayland.md](./wayland.md) |
+| **Desktop** | Install X11 desktops and window managers (16) — see [desktops.md](./desktops.md) |
+| **Desktop - Wayland** | Install Kiro Wayland configs (13) — see [wayland.md](./wayland.md) |
 | **Fastfetch** | fastfetch config |
 | **Hybrid graphics** | Two-GPU laptops: installs nvidia-prime + switcheroo-control, per-app "Always use discrete GPU". Greyed out with fewer than two GPUs |
 | **Icons Horst** / **Icons Neo Candy** / **Icons Surfn** | Icon theme families |
@@ -52,7 +52,7 @@ Step-by-step recipes with the button labels in every language:
 | **Software** | Curated installers for common apps |
 | **Streamline** | Remove optional apps by category (Kiro and KiroTux only) |
 | **System** | System inspector |
-| **Themer** | Apply a coordinated theme set |
+| **Themer** | Gallery of Kiro TWM Tweak Tool for the tiling window managers, with a button to install or open it. It applies no themes itself |
 | **User** | User management |
 | **Wallpaper** | Set the wallpaper |
 
